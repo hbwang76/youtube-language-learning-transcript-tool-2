@@ -95,6 +95,21 @@ const en = {
   closingToolLine:
     "Every line comes back with its timestamp — copy it or take the file with you.",
 
+  // vocabulary tool (the YouTube subtitles vocabulary list page)
+  vtToolName: "Vocabulary list builder",
+  vtRun: "Build your vocabulary list",
+  vtRunNotReady: "Paste a YouTube link to start",
+  vtRunWorking: "Building your vocabulary list…",
+  vtHint: "Reads the video's public subtitles on your device. Free, no sign-up.",
+  vtSample: "Try a sample list",
+  vtCopy: "Copy CSV",
+  vtDlCsv: "Download .csv",
+  vtWordsChip: "{n} words",
+  vtCsvChip: "CSV",
+  vtFaqTitle: "Questions about the vocabulary list",
+  closingVocabTitle: "A vocabulary list from your next video",
+  closingVocabLine:
+    "One paste, one CSV. The list is built right here in your browser and stays on your device.",
   // contact form
   contactEmailLabel: "Your email",
   contactEmailHint: "We reply to this address.",

@@ -1,0 +1,82 @@
+{
+  "title": "YouTube Subtitles Vocabulary List – Download as CSV",
+  "description": "Paste a YouTube link and get a downloadable vocabulary list CSV built from the video's subtitles, with each word, its original sentence and a timestamp.",
+  "h1": "YouTube Subtitles Vocabulary List",
+  "heroText": "Paste a public YouTube link in the tool below. This page is the vocabulary preset of the same engine that builds the study sheet: it reads the video's subtitles and hands back a youtube subtitles vocabulary list as a CSV download — every word worth learning, the sentence it appeared in, and the moment to replay. It runs in your browser, free, with no sign-up.",
+  "ctas": [
+    {
+      "label": "Build your vocabulary list",
+      "href": "/youtube-subtitles-vocabulary-list/",
+      "primary": true
+    },
+    {
+      "label": "Get the full study sheet instead",
+      "href": "/youtube-transcript-tool/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "three-steps",
+      "title": "From link to download in three steps",
+      "body": "The tool at the top of this page does one job, and it takes three steps."
+    },
+    {
+      "id": "sample-list",
+      "title": "A sample vocabulary list from a real video",
+      "body": "This is what a run of the tool looks like. The rows below come from a run on a real public video — Steve Jobs' 2005 Stanford commencement address. Paste that same link into the tool above and you can regenerate this vocabulary list from the youtube video yourself, edit it, and download it.",
+      "items": [
+        {
+          "title": "limited",
+          "body": "“Your time is limited, so don't waste it living someone else's life.” · 14:37"
+        },
+        {
+          "title": "curiosity",
+          "body": "“Much of what I stumbled into by following my curiosity and intuition turned out to be priceless.” · 5:12"
+        },
+        {
+          "title": "connect",
+          "body": "“You can only connect the dots looking backwards.” · 7:26"
+        }
+      ]
+    },
+    {
+      "id": "csv-fields",
+      "title": "What is inside the CSV",
+      "body": "A vocabulary list from youtube video subtitles is only useful if it survives outside this page, so every row keeps three fields.",
+      "items": [
+        {
+          "title": "词 — the word",
+          "body": "The vocabulary item itself, one row per word."
+        },
+        {
+          "title": "原句 — the original sentence",
+          "body": "The subtitle sentence the word appeared in, so you always meet the word in the context you actually heard."
+        },
+        {
+          "title": "时间戳 — the timestamp",
+          "body": "The moment in the video to replay, so a word you are unsure about is one click from the clip where it was said."
+        }
+      ]
+    },
+    {
+      "id": "review",
+      "title": "Putting the list to work",
+      "body": "The CSV is built to import straight into Anki or any other spaced-repetition deck that reads CSV: the word becomes the front, the original sentence and timestamp become the back, and replaying the timestamped clip is your listening check.\n\nYou will notice the list is short rather than a transcript dump. The youtube transcript vocabulary extractor behind this page skips the common function words any learner already knows and keeps the words that carry the video's meaning, so what you import is learner-sized — the words actually worth a card — not every token in the captions."
+    },
+    {
+      "id": "whole-video",
+      "title": "Want the whole video, sentence by sentence?",
+      "body": "A word list is for review. If you are still at the studying-the-video stage, the <a href=\"/youtube-transcript-tool/\">main tool</a> turns the same link into a side-by-side study sheet with per-sentence replay.\n\nWhen the list is what you came for, scroll back up, paste your link and build your vocabulary list."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What does a video need for the vocabulary list to work?",
+      "answer": "Two things: the video has to be public, and it has to carry subtitles — YouTube's own captions, human-made or auto-generated. Videos with only auto-captions still work, though the wording of the sentences follows what those captions say."
+    },
+    {
+      "question": "How is this CSV different from the main tool's output?",
+      "answer": "The main tool builds a full study sheet — the whole transcript, laid out for reading and replay. This page exports only the vocabulary layer: word, sentence and timestamp as CSV rows, sized for Anki import and review away from the page."
+    }
+  ]
+}

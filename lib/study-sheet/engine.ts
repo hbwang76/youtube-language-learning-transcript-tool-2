@@ -185,6 +185,18 @@ export function toVocabCsv(vocab: VocabItem[]): string {
 }
 
 /**
+ * The vocabulary page's list CSV: one row per word with the first sentence it
+ * appears in and the timestamp of that moment (quoting per RFC 4180).
+ */
+export function toVocabListCsv(vocab: VocabItem[]): string {
+  const cell = (value: string) => `"${value.replace(/"/g, '""')}"`;
+  const rows = vocab.map((item) =>
+    [cell(item.word), cell(item.sentence), formatStamp(item.firstT)].join(","),
+  );
+  return ["Word,First sentence,Timestamp", ...rows].join("\n");
+}
+
+/**
  * Anki-importable deck text: one card per sentence, front the original line,
  * back its translation. The leading header lines are Anki's own import
  * directives, so a visitor drags the file in and Anki picks tab separators

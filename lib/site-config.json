@@ -238,6 +238,17 @@
       "copyContractRef": "copy:83c83d824b68e17d8f633c4134190384b8b4fe90d1244ce0649469ebb5236d46",
       "verdict": "not_applicable",
       "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/youtube-subtitles-vocabulary-list/",
+      "contentKey": "youtube-subtitles-vocabulary-list",
+      "role": "tool_variant",
+      "title": "YouTube Subtitles Vocabulary List – Download as CSV",
+      "description": "Paste a YouTube link and get a downloadable vocabulary list CSV built from the video's subtitles, with each word, its original sentence and a timestamp.",
+      "index": true,
+      "navLabel": "Vocabulary List",
+      "lastModified": "2026-12-29",
+      "canonical": "/youtube-subtitles-vocabulary-list/"
     }
   ],
   "nav": [
@@ -252,6 +263,10 @@
     {
       "label": "Transcript tool",
       "href": "/youtube-transcript-tool/"
+    },
+    {
+      "label": "Vocabulary List",
+      "href": "/youtube-subtitles-vocabulary-list/"
     }
   ],
   "navGroups": [],
@@ -1017,6 +1032,10 @@
         {
           "label": "Transcript tool",
           "href": "/youtube-transcript-tool/"
+        },
+        {
+          "label": "Vocabulary List",
+          "href": "/youtube-subtitles-vocabulary-list/"
         },
         {
           "label": "Pricing",

@@ -47,7 +47,7 @@ const LANGS: { value: string; label: string }[] = [
   { value: "tr", label: "Türkçe" },
 ];
 
-type ToolState = "idle" | "working" | "success" | "error";
+type ToolState = "idle" | "working" | "success";
 
 // The bundled sample sheet — the tool's own working output, shown as soon as
 // the page loads and reused by the "try a sample" action. `sample: true`
@@ -107,7 +107,7 @@ export default function StudySheetTool({ ui }: { ui: UiStrings }) {
                 : ui.errUpstream;
       setErrorMsg(`${ui.errorPrefix} ${message}`);
       setErrorCode(code);
-      setState("error");
+      setState("success");
     },
     [ui],
   );
@@ -117,10 +117,9 @@ export default function StudySheetTool({ ui }: { ui: UiStrings }) {
       const value = (rawUrl ?? url).trim();
       const parsed = parseYouTubeUrl(value);
       if (!parsed) {
-        setErrorMsg(`${ui.errorPrefix} ${ui.errInvalid}`);
-        setErrorCode("invalid_url");
-        setSheet(null);
-        setState("error");
+        // The message itself is this run's output; keep the earlier sheet on
+        // screen rather than wiping it under the visitor.
+        fail("invalid-url");
         return;
       }
       abortRef.current?.abort();
@@ -317,7 +316,7 @@ export default function StudySheetTool({ ui }: { ui: UiStrings }) {
           </div>
         </details>
         {errorMsg ? (
-          <p className="ss-error" data-tool-error role="alert">
+          <p className="ss-error" data-tool-output role="alert">
             {errorMsg}
           </p>
         ) : null}

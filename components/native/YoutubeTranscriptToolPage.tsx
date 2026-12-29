@@ -131,6 +131,12 @@ export default function YoutubeTranscriptToolPage({
           );
         })}
 
+        <p className="ss-tool-hint">
+          Just the words? The <a href="/youtube-subtitles-vocabulary-list/">vocabulary list preset</a> of
+          this engine turns the same link into a downloadable CSV — every word worth learning, its
+          original sentence and a timestamp.
+        </p>
+
         <Closing
           id="closing"
           title={ui.closingToolTitle}

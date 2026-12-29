@@ -22,7 +22,7 @@ import type { UiStrings } from "@/lib/ui-strings";
 
 const SAMPLE_URL = `https://www.youtube.com/watch?v=${SAMPLE_VIDEO_ID}`;
 
-type ToolState = "idle" | "working" | "success" | "error";
+type ToolState = "idle" | "working" | "success";
 
 // The bundled sample transcript — the tool's own working output, shown as
 // soon as the page loads and reused by the sample action. `sample: true`
@@ -72,7 +72,7 @@ export default function PlainTranscriptTool({ ui }: { ui: UiStrings }) {
                 : ui.errUpstream;
       setErrorMsg(`${ui.errorPrefix} ${message}`);
       setErrorCode(code);
-      setState("error");
+      setState("success");
     },
     [ui],
   );
@@ -82,10 +82,9 @@ export default function PlainTranscriptTool({ ui }: { ui: UiStrings }) {
       const value = (rawUrl ?? url).trim();
       const parsed = parseYouTubeUrl(value);
       if (!parsed) {
-        setErrorMsg(`${ui.errorPrefix} ${ui.errInvalid}`);
-        setErrorCode("invalid_url");
-        setResult(null);
-        setState("error");
+        // The message itself is this run's output; keep the earlier
+        // transcript on screen rather than wiping it under the visitor.
+        fail("invalid-url");
         return;
       }
       abortRef.current?.abort();
@@ -224,7 +223,7 @@ export default function PlainTranscriptTool({ ui }: { ui: UiStrings }) {
           </p>
         </form>
         {errorMsg ? (
-          <p className="ss-error" data-tool-error role="alert">
+          <p className="ss-error" data-tool-output role="alert">
             {errorMsg}
           </p>
         ) : null}

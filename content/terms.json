@@ -1,0 +1,35 @@
+{
+  "title": "Terms of Use – Youtube Language Learning Transcript Tool",
+  "description": "The rules for using this site: lawful study use, public videos only, no redistribution of copyrighted transcripts, no affiliation with YouTube.",
+  "h1": "Terms of Use",
+  "heroText": "By using this site you accept these terms. They are short on purpose.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "permitted-use",
+      "title": "What you may use the tool for",
+      "body": "The tool is for studying language with youtube subtitles and transcripts of public videos you have the right to view. Download transcript output for your own study or your own classroom; do not republish it as your own material or use it to circumvent a rights holder's controls."
+    },
+    {
+      "id": "no-affiliation",
+      "title": "Independence",
+      "body": "This is an independent site run by its owner. It is not affiliated with, endorsed by or sponsored by YouTube, Google or any other service named on it. Product names are used descriptively."
+    },
+    {
+      "id": "paid-plans",
+      "title": "Paid plans",
+      "body": "Subscriptions renew each month or year until cancelled, and can be cancelled anytime from your account; cancellation takes effect at the end of the paid period. Refunds are governed by the [refund policy](/refund/). Fair use of the service is expected; automated bulk use may be limited."
+    },
+    {
+      "id": "liability",
+      "title": "The service as it is",
+      "body": "The tool is provided as it is. Transcripts and translations can contain errors, so check anything you rely on for teaching or publication. If a result looks wrong, the [contact page](/contact/) is the fastest way to report it."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Terms of Use",
+    "url": "https://site.example/terms/"
+  }
+}

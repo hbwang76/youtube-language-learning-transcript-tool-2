@@ -1,0 +1,204 @@
+{
+  "title": "YouTube Language Learning Transcript Tool – Free Study Sheets",
+  "description": "Paste a YouTube link and get a study sheet: side-by-side transcript and translation, vocabulary list, Anki export. Free in your browser, no sign-up.",
+  "h1": "YouTube Language Learning Transcript Tool",
+  "heroText": "Paste a public YouTube link and get a study sheet you can learn from: the youtube transcript and its translation side by side, sentence by sentence, with a vocabulary list ready for Anki. The sheet — transcript, translation, vocabulary and export — is built in your browser and free, with no account and no monthly count. A paid plan adds cloud AI sentence explanations for when you want more than the sheet. <a href=\"/youtube-transcript-tool/\">Start with a video now</a> or see what the <a href=\"/pricing/\">paid plans</a> add.",
+  "ctas": [
+    {
+      "label": "Build a study sheet",
+      "href": "/youtube-transcript-tool/",
+      "primary": true
+    },
+    {
+      "label": "See what Pro adds",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How it works",
+      "body": "Three steps, all on this site, none of them needing an account. The heavy part — reading the youtube captions, splitting them into sentences, lining up the translation — happens on your device.",
+      "steps": [
+        {
+          "title": "Paste the video link",
+          "body": "Copy the address of any public YouTube video you want to learn from and paste it into the tool. Public videos with captions available work; nothing is uploaded and no sign-in is asked first."
+        },
+        {
+          "title": "Read the study sheet",
+          "body": "The tool returns the transcript and its translation side by side, sentence by sentence. Click any sentence to replay that moment in the video, so listen and repeat practice stays in rhythm with the speaker."
+        },
+        {
+          "title": "Study and export",
+          "body": "A vocabulary list is pulled out of the video automatically, and everything exports to Anki or CSV, so your review keeps going after the tab closes."
+        }
+      ]
+    },
+    {
+      "id": "supported-languages",
+      "title": "Languages it supports",
+      "body": "The tool reads the youtube captions that already exist on the video, so it works for any language a video has captions in — English, Spanish, Japanese, Korean, French, German and the rest. For learners studying English or another widely captioned language, auto-generated captions give every public video a transcript; human-made captions give the cleanest sentence splits. Each sentence can carry an example-sentence note in the paid plan's cloud explanations, where a stronger cloud model explains usage and grades difficulty sentence by sentence. If a video has no captions at all, there is nothing to read out, and the tool tells you so instead of guessing.",
+      "table": {
+        "caption": "What language learners get here compared with tools built for creators",
+        "columns": [
+          "This site's study sheet",
+          "Transcript tools built for creators"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Free use",
+              "Full study sheet in your browser, no account"
+            ],
+            "status": "working",
+            "recordKey": "cmp-free",
+            "evidenceRefs": [
+              "ev_026",
+              "ev_027"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://www.youtube-transcript.io/pricing"
+          },
+          {
+            "cells": [
+              "Output",
+              "Side-by-side translation, vocabulary list, Anki export"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "cmp-output",
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://www.youtube-transcript.io/"
+          },
+          {
+            "cells": [
+              "Built for",
+              "Language learning"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "cmp-audience",
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://www.youtube-transcript.io/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-29"
+      }
+    },
+    {
+      "id": "study-sheet",
+      "title": "From transcript to Anki deck",
+      "body": "A transcript alone is text. What makes it a study sheet is what hangs off each sentence.",
+      "items": [
+        {
+          "title": "Sentence by sentence",
+          "body": "Original and translation line up, and every line is clickable back to its clip — the replay is how listen and repeat practice works."
+        },
+        {
+          "title": "Vocabulary list",
+          "body": "Words worth learning are collected from the video automatically, so you do not copy them out by hand."
+        },
+        {
+          "title": "Anki export",
+          "body": "The sheet exports to Anki or CSV. Import it into your spaced repetition deck and the sentences come back for review on the schedule Anki decides."
+        },
+        {
+          "title": "Cloud explanations",
+          "body": "A paid plan sends sentences to a stronger cloud model for usage notes, example sentences and difficulty grading, for the parts your device cannot do."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Frequently asked questions",
+      "body": "Questions learners ask before their first video. The answers that follow each question are the shortest form of this page's facts."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is the study sheet really free?",
+      "answer": "Yes. The sheet — transcript, side-by-side translation, vocabulary list and export — is built in your browser, so it costs nothing to run and carries no sign-in or monthly count. The only paid part is the cloud AI sentence explanations, which are sold on the Pro and Studio plans and never given as a free trial."
+    },
+    {
+      "question": "Does it work with any YouTube video?",
+      "answer": "Any public video that has captions works: human-made captions give the cleanest result, and auto-generated ones still produce a usable transcript. Private, unlisted and deleted videos have no captions the tool can read, so they will not build a sheet."
+    },
+    {
+      "question": "What is Anki and why export to it?",
+      "answer": "Anki is a free flashcard program built on spaced repetition: it shows each card again just before you would forget it. Exporting the sheet's sentences and vocabulary as a deck means the video you studied today keeps coming back in reviews, without any extra work from you."
+    },
+    {
+      "question": "What happens to my link and the transcript?",
+      "answer": "The free sheet is built entirely on your device, and the video's transcript is never uploaded or stored by the site. When you buy a cloud explanation, that sentence's text is sent to the site's server to be processed, and that is the only traffic that leaves your browser."
+    },
+    {
+      "question": "A video did not build a sheet — what now?",
+      "answer": "First check that the video is public and has captions open on YouTube itself. If it does and the tool still fails, write through the form on the <a href=\"/contact/\">contact page</a> and include the video link and what you saw, so the problem can be reproduced and fixed."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "Youtube Language Learning Transcript Tool",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Youtube Language Learning Transcript Tool",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Web browser",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is the study sheet really free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The sheet — transcript, side-by-side translation, vocabulary list and export — is built in your browser, so it costs nothing to run and carries no sign-in or monthly count. The only paid part is the cloud AI sentence explanations, which are sold on the Pro and Studio plans and never given as a free trial."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it work with any YouTube video?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Any public video that has captions works: human-made captions give the cleanest result, and auto-generated ones still produce a usable transcript. Private, unlisted and deleted videos have no captions the tool can read, so they will not build a sheet."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is Anki and why export to it?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Anki is a free flashcard program built on spaced repetition: it shows each card again just before you would forget it. Exporting the sheet's sentences and vocabulary as a deck means the video you studied today keeps coming back in reviews, without any extra work from you."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens to my link and the transcript?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The free sheet is built entirely on your device, and the video's transcript is never uploaded or stored by the site. When you buy a cloud explanation, that sentence's text is sent to the site's server to be processed, and that is the only traffic that leaves your browser."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "A video did not build a sheet — what now?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "First check that the video is public and has captions open on YouTube itself. If it does and the tool still fails, write through the form on the contact page and include the video link and what you saw, so the problem can be reproduced and fixed."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Youtube Language Learning Transcript Tool",
+  "short_name": "Youtube Language Learnin",
+  "description": "Paste a YouTube link and get a free language-learning study sheet: side-by-side transcript, sentence replay, auto vocabulary list and Anki export.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#eff3f6",
+  "theme_color": "#eff3f6",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

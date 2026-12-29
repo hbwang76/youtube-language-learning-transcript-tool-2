@@ -1,0 +1,15 @@
+{
+  "available": [
+    "/images/entities/cmp-free.svg",
+    "/images/entities/cmp-output.svg",
+    "/images/entities/cmp-audience.svg",
+    "/images/entities/price.svg",
+    "/images/entities/cloud-ai-explanations.svg",
+    "/images/entities/sentence-by-sentence-explanations.svg",
+    "/images/entities/example-sentences-and-difficulty-grading.svg",
+    "/images/entities/study-sheet-on-your-device-transcript-translation-side-by-side.svg",
+    "/images/entities/auto-vocabulary-list-listen-and-repeat-anki-and-csv-export.svg",
+    "/images/entities/plain-transcript-with-timestamps-download-transcript-as-text.svg"
+  ],
+  "missing": []
+}

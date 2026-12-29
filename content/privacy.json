@@ -1,0 +1,40 @@
+{
+  "title": "Privacy Policy – Youtube Language Learning Transcript Tool",
+  "description": "What this site collects: nothing for free device use; sentence text sent only for paid cloud explanations; payment data stays with Stripe.",
+  "h1": "Privacy Policy",
+  "heroText": "This policy states what the site collects, in plain terms, for the free tool and the paid plans.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "free-use",
+      "title": "Free use on your device",
+      "body": "Building a study sheet, a transcript translation or a vocabulary list happens on your own device. The video is not uploaded, no transcript leaves your browser, and no account is created. The site's server never sees your free-usage input."
+    },
+    {
+      "id": "cloud-explanations",
+      "title": "Paid cloud explanations",
+      "body": "A cloud AI explanation sends the text of the sentence you ask about to the site's server, where it is processed and returned to you. Only that sentence text is sent, not the whole video or your file. Server logs may keep minimal technical records needed to run the service."
+    },
+    {
+      "id": "payments",
+      "title": "Payments",
+      "body": "Checkout is handled by Stripe. Card details stay with Stripe and are never stored on this site. Payment records are kept only as far as needed for billing, receipts and refunds."
+    },
+    {
+      "id": "requests",
+      "title": "Questions and deletion requests",
+      "body": "Write through the [contact form](/contact/). Deletion requests are carried out without unnecessary delay. This policy works together with the [terms of use](/terms/) and the [cookie policy](/cookies/)."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Files processed in the cloud are used for that job only and deleted as soon as it finishes. Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Privacy Policy",
+    "url": "https://site.example/privacy/"
+  }
+}

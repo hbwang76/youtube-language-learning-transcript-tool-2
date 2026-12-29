@@ -1,0 +1,226 @@
+{
+  "title": "Pricing – Free Tool & Premium Plans",
+  "description": "Study sheets are free on your device. Pro and Studio plans add cloud AI explanations, starting at $2 for your first month. Cancel anytime.",
+  "h1": "Pricing – Free Tool & Premium Plans",
+  "heroText": "The study sheet builder and the plain [YouTube transcript tool](/youtube-transcript-tool/) run free on your device, with no sign-in. The paid plans are for learners who want a stronger cloud model to explain each sentence, give example sentences and grade difficulty — and for teachers building material for a whole class.",
+  "ctas": [
+    {
+      "label": "Build a free study sheet",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Try Pro for $2",
+      "href": "/",
+      "primary": false,
+      "action": "checkout",
+      "product": "pro",
+      "provider": "stripe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Plans",
+      "body": "Prices are shown per month; yearly plans bill once a year and save money. Every paid plan includes everything the free tool does.",
+      "items": [
+        {
+          "title": "Free – $0",
+          "body": "Everything runs on your device: build a study sheet with side-by-side transcript translation, an auto vocabulary list, click a sentence to listen and repeat, and download transcript files or export to Anki and CSV. No sign-in, no daily limit."
+        },
+        {
+          "title": "Pro – $2 for your first month, then $9/mo",
+          "body": "For new customers only: the first month is $2 instead of $9. 200 cloud AI explanations a month: a stronger cloud model explains each sentence, writes example sentences and grades difficulty."
+        },
+        {
+          "title": "Pro yearly – $7.50/mo",
+          "body": "Save 17% against monthly billing. Billed $90 yearly, 200 cloud AI explanations a month. The same features as Pro monthly, with the first-month offer open to new monthly customers."
+        },
+        {
+          "title": "Studio – $19/mo",
+          "body": "For teachers and heavy users. 600 cloud AI explanations a month for building lesson material across several videos and classes. Everything in Pro."
+        },
+        {
+          "title": "Studio yearly – $15/mo",
+          "body": "Save 21% against monthly billing. Billed $180 yearly, 600 cloud AI explanations a month."
+        },
+        {
+          "title": "100 AI Explanations – $9.99 once",
+          "body": "A one-time pack of 100 cloud AI explanations that never expire. Suits a single project or a trial before a subscription."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "What separates the plans",
+      "body": "Every row is a difference between the plans; anything not listed works the same everywhere.",
+      "table": {
+        "caption": "Plan comparison",
+        "columns": [
+          "Feature",
+          "Free",
+          "Pro",
+          "Studio",
+          "Pack"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Price",
+              "$0",
+              "$2 first month, then $9/mo (yearly: $7.50/mo)",
+              "$19/mo (yearly: $15/mo)",
+              "$9.99 once"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-29"
+          },
+          {
+            "cells": [
+              "Cloud AI explanations",
+              "None",
+              "200 a month",
+              "600 a month",
+              "100, never expire"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-29"
+          },
+          {
+            "cells": [
+              "Sentence-by-sentence explanations",
+              "No",
+              "Yes",
+              "Yes",
+              "Yes"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-29"
+          },
+          {
+            "cells": [
+              "Example sentences and difficulty grading",
+              "No",
+              "Yes",
+              "Yes",
+              "Yes"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-29"
+          },
+          {
+            "cells": [
+              "Study sheet on your device, transcript translation side by side",
+              "Yes",
+              "Yes",
+              "Yes",
+              "Yes"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-29"
+          },
+          {
+            "cells": [
+              "Auto vocabulary list, listen and repeat, Anki and csv export",
+              "Yes",
+              "Yes",
+              "Yes",
+              "Yes"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-29"
+          },
+          {
+            "cells": [
+              "Plain transcript with timestamps, download transcript as text",
+              "Yes",
+              "Yes",
+              "Yes",
+              "Yes"
+            ],
+            "status": "working",
+            "observedAt": "2026-12-29"
+          }
+        ]
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Billing questions",
+      "body": "Payment, cancellation and refund terms in short. The full refund policy lives on its [refund page](/refund/)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How do I cancel a subscription?",
+      "answer": "Cancel anytime from your account, and the plan stays active to the end of the paid period. You keep your monthly allowance until then, and you are not charged again."
+    },
+    {
+      "question": "Can I get a refund?",
+      "answer": "Yes. If a charge was made in error or the tool failed to deliver what the plan promises, write through the contact form within 14 days of the charge and we return the full amount. Details are on the refund page."
+    },
+    {
+      "question": "What counts as a cloud AI explanation?",
+      "answer": "One explanation of one sentence, with its example sentences and difficulty grade. Your own device work — building study sheets, vocabulary lists, exports — never uses the allowance."
+    },
+    {
+      "question": "Do pack credits and subscription allowances behave the same?",
+      "answer": "No. A subscription's 200 or 600 explanations reset each month. The $9.99 pack's 100 explanations never expire, so you can spread them over as long as you like."
+    },
+    {
+      "question": "Is my video ever uploaded?",
+      "answer": "No. Your device builds the study sheet from the public link directly. Only when you ask for a cloud explanation does that sentence's text go to the site's server, and nothing else."
+    },
+    {
+      "question": "Which payment methods do you take?",
+      "answer": "Checkout is handled by Stripe, so major cards work worldwide. Payments and card details stay with Stripe; the site never sees them."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "name": "Pricing – Free Tool & Premium Plans",
+        "url": "https://site.example/pricing/"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I cancel a subscription?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cancel anytime from your account, and the plan stays active to the end of the paid period. You keep your monthly allowance until then, and you are not charged again."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I get a refund?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. If a charge was made in error or the tool failed to deliver what the plan promises, write through the contact form within 14 days of the charge and we return the full amount. Details are on the refund page."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What counts as a cloud AI explanation?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "One explanation of one sentence, with its example sentences and difficulty grade. Your own device work never uses the allowance."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do pack credits and subscription allowances behave the same?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. A subscription's explanations reset each month. The $9.99 pack's 100 explanations never expire."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

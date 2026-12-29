@@ -1,0 +1,35 @@
+{
+  "title": "Refund & Cancellation – Youtube Language Learning Transcript Tool",
+  "description": "Cancel anytime from your account; refunds within 14 days of a charge when it was made in error or the tool failed to deliver.",
+  "h1": "Refund & Cancellation Policy",
+  "heroText": "Short terms so you always know where you stand.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "cancellation",
+      "title": "Cancelling",
+      "body": "Cancel anytime from your account, in one step. The plan stays active to the end of the period you paid for, your monthly allowance keeps working until then, and no further charge is made."
+    },
+    {
+      "id": "refunds",
+      "title": "Refunds",
+      "body": "If a charge was made in error, or the tool failed to deliver what the plan promises, request a refund within 14 days of the charge and the full amount is returned to your payment method. Write through the [contact form](/contact/) with the plan name, the charge date and what went wrong."
+    },
+    {
+      "id": "packs",
+      "title": "One-time packs",
+      "body": "The $9.99 explanation pack never expires, so unused credits do not lapse. The same 14-day refund rule applies to a pack that proves unusable."
+    },
+    {
+      "id": "who-to-ask",
+      "title": "Questions first",
+      "body": "If something about a charge is unclear, ask before assuming the worst — most billing questions are answered the same day, and the pricing page's [billing FAQ](/pricing/) covers renewals and allowances."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Refund & Cancellation Policy",
+    "url": "https://site.example/refund/"
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "title": "YouTube Transcript Tool – Free with Timestamps",
+  "description": "Get the full transcript of any public YouTube video with per-sentence timestamps. Copy it or download it as text, free in your browser, no sign-up.",
+  "h1": "YouTube Transcript Tool",
+  "heroText": "Paste a public YouTube link and get the plain youtube transcript with a timestamp on every sentence, ready to copy or download as a text file. It runs free on your device with no sign-up and no monthly count, and when you want the same transcript as a side-by-side study sheet, the <a href=\"/\">language learning tool</a> builds one from the same link.",
+  "ctas": [
+    {
+      "label": "Get the transcript",
+      "href": "/youtube-transcript-tool/",
+      "primary": true
+    },
+    {
+      "label": "Turn it into a study sheet",
+      "href": "/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How to get a transcript",
+      "body": "This page is the same engine as the study sheet, set to its plainest output: the youtube transcript exactly as the video's captions carry it, split into sentences and stamped so each line points back to its moment in the video.",
+      "steps": [
+        {
+          "title": "Paste the link",
+          "body": "Drop in the address of any public YouTube video. The tool reads the youtube captions that video carries, so no video file is processed and nothing is uploaded anywhere."
+        },
+        {
+          "title": "Read it with timestamps",
+          "body": "The transcript arrives sentence by sentence, each line marked with its start time. That makes the text usable as an index: find the sentence, replay the clip, check the wording."
+        },
+        {
+          "title": "Copy or download",
+          "body": "Copy the whole transcript to your clipboard, or download it as a plain text file with the timestamps kept. It is yours to paste into notes, a glossary or a flashcard deck."
+        }
+      ]
+    },
+    {
+      "id": "export-formats",
+      "title": "Ways to take the transcript away",
+      "body": "The plain transcript keeps the format simple so it opens anywhere.",
+      "items": [
+        {
+          "title": "Copy to clipboard",
+          "body": "One copy action takes every sentence and its timestamp, ready to paste into any editor or note app."
+        },
+        {
+          "title": "Download as text",
+          "body": "A plain .txt file with timestamps on each line — no special software needed to open it."
+        },
+        {
+          "title": "Anki and CSV",
+          "body": "The study sheet built from the same video exports sentence cards for Anki and a vocabulary list as CSV, which the plain text here does not carry."
+        }
+      ]
+    },
+    {
+      "id": "who-this-is-for",
+      "title": "Who uses the plain transcript",
+      "body": "Language learners use it as the raw material before the study sheet: scan the transcript first, then decide whether the video is worth studying sentence by sentence. It is also handy for quoting a speaker exactly — the timestamp says where each sentence was said — and for pulling captions from a video you cannot rewatch. Whatever the reason, the tool does one thing: reads the youtube captions of a public video and hands them back clean, on your device, without asking who you are."
+    },
+    {
+      "id": "faq",
+      "title": "Questions about the transcript tool",
+      "body": "Short answers to what people ask before pasting their first link."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Are the timestamps exact?",
+      "answer": "Each timestamp is the start time of that sentence's caption, the same timing YouTube's own transcript panel shows. Sentences that were spoken across two caption blocks may start a beat late, so treat a timestamp as the sentence's beginning rather than a frame-exact cut."
+    },
+    {
+      "question": "Do auto-generated captions work?",
+      "answer": "Yes. Videos with only YouTube's automatic captions still return a full transcript, though the wording follows what the captions say, and auto-captions contain more speech errors than human-made ones. Punctuation and sentence splits follow the caption text too."
+    },
+    {
+      "question": "Is there a limit on how many transcripts I can get?",
+      "answer": "No. Reading a transcript runs on your device, so there is no monthly count, no sign-in and no wait. The paid plans on this site sell only the cloud AI explanations, not more transcripts."
+    },
+    {
+      "question": "Where does the transcript go?",
+      "answer": "Nowhere. The tool runs in your browser and the transcript is never uploaded or stored by the site. What you copy or download stays on your device until you move it yourself."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "YouTube Transcript Tool by Youtube Language Learning Transcript Tool",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Web browser",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Are the timestamps exact?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Each timestamp is the start time of that sentence's caption, the same timing YouTube's own transcript panel shows. Sentences that were spoken across two caption blocks may start a beat late, so treat a timestamp as the sentence's beginning rather than a frame-exact cut."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do auto-generated captions work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Videos with only YouTube's automatic captions still return a full transcript, though the wording follows what the captions say, and auto-captions contain more speech errors than human-made ones. Punctuation and sentence splits follow the caption text too."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is there a limit on how many transcripts I can get?",
+            "answer": "No. Reading a transcript runs on your device, so there is no monthly count, no sign-in and no wait. The paid plans on this site sell only the cloud AI explanations, not more transcripts."
+          },
+          {
+            "@type": "Question",
+            "name": "Where does the transcript go?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nowhere. The tool runs in your browser and the transcript is never uploaded or stored by the site. What you copy or download stays on your device until you move it yourself."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

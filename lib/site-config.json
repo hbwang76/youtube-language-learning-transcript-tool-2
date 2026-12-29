@@ -1,0 +1,1037 @@
+{
+  "title": "YouTube Language Learning Transcript Tool – Free Study Sheets",
+  "description": "Paste a YouTube link and get a free language-learning study sheet: side-by-side transcript, sentence replay, auto vocabulary list and Anki export.",
+  "brandName": "Youtube Language Learning Transcript Tool",
+  "domain": "youtube-language-learning-transcript-tool-2.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "YouTube Language Learning Transcript Tool – Free Study Sheets",
+    "description": "Paste a YouTube link and get a study sheet: side-by-side transcript and translation, vocabulary list, Anki export. Free in your browser, no sign-up.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "Home",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "97aa81afd4db029aea743cca60d772ab2307d83791effdfa262bc67c75e50bca",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:586b050e609a2f1b8efa8ca0ed7e37a432a7590ab5df402538449e619280593b",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  },
+  {
+    "path": "/youtube-transcript-tool/",
+    "contentKey": "transcript-tool",
+    "title": "YouTube Transcript Tool – Free with Timestamps",
+    "description": "Get the full transcript of any public YouTube video with per-sentence timestamps. Copy it or download it as text, free in your browser, no sign-up.",
+    "index": true,
+    "canonical": "/youtube-transcript-tool/",
+    "navLabel": "Transcript tool",
+    "role": "tool",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/youtube-transcript-tool/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "a7340509e8c03605c14e41e1197aff3f6c7465b964b533e7c234cae850b24eb7",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:4c1b00a2c09ac5ad4599d22ca3d9fc6a24e2d09986892587a990158792d92e61",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  },
+  {
+    "path": "/pricing/",
+    "contentKey": "pricing",
+    "title": "Pricing – Free Tool & Premium Plans",
+    "description": "Study sheets are free on your device. Pro and Studio plans add cloud AI explanations, starting at $2 for your first month. Cancel anytime.",
+    "index": true,
+    "canonical": "/pricing/",
+    "navLabel": "Pricing",
+    "role": "pricing",
+    "routeArchetype": "pricing",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/pricing/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "1e6f5b1612cd0db849c6c9280da0bae5a8dc014a897aaa8c63ae10d444acc042",
+    "requiredStates": [
+      "plans_ready",
+      "checkout_unavailable_or_removed"
+    ],
+    "requiredActions": [
+      "inspect_plan_limits",
+      "select_plan_or_contact"
+    ],
+    "copyContractRef": "copy:81be419c9d8d34177cf466c5962cf7d5830543bb4549b9ab33747a97c42fdbe2",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Contact Youtube Language Learning Transcript Tool",
+    "description": "Write to the site's owner through the message form: a result that looks wrong, a missing feature, a billing question or a privacy request.",
+    "index": false,
+    "canonical": "/contact/",
+    "navLabel": "Contact",
+    "role": "contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "c7eb61c5eb49dde96eaf1a92c3c32ae2867cb66e4a31ddf15a890c117eaa38c8",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:665323344278361e65b24c14800bb4b1b39dcbbf0a274189c7bf1fb3dc5fb29a",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Privacy Policy – Youtube Language Learning Transcript Tool",
+    "description": "What this site collects: nothing for free device use; sentence text sent only for paid cloud explanations; payment data stays with Stripe.",
+    "index": false,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "c6b62a12e2fc08d3aa55acd51eb87b2f3781ffd4168727d564718729f1cca397",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:1bf4e89e10d2e0e948deba5be112ce5342da18b130b1d8fb133163896e7342d8",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Terms of Use – Youtube Language Learning Transcript Tool",
+    "description": "The rules for using this site: lawful study use, public videos only, no redistribution of copyrighted transcripts, no affiliation with YouTube.",
+    "index": false,
+    "canonical": "/terms/",
+    "navLabel": "Terms",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/terms/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "ba83aabe4905862b84a725566966fc1adf7a0b87a490ad9b45168a217c0e4958",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:972eb3b9c7debe706b09d1055942034173c09d56a96d5b897adb07112e052fd8",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Cookie Policy – Youtube Language Learning Transcript Tool",
+    "description": "The cookies this site uses: essential ones to keep the site working and Stripe's payment cookies. No advertising cookies.",
+    "index": false,
+    "canonical": "/cookies/",
+    "navLabel": "Cookie Policy – Youtube Language Learning Transcript Tool",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/cookies/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "c75a63f93b2a9a42abd29551a52bdcef07fe4bff1ec4124e5ec1bbfcf8e180d8",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:9598a31d1c9cfa8a553924282eaf7776645a530881d05d41b1ce7cf8940f83a9",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  },
+  {
+    "path": "/refund/",
+    "contentKey": "refund",
+    "title": "Refund & Cancellation – Youtube Language Learning Transcript Tool",
+    "description": "Cancel anytime from your account; refunds within 14 days of a charge when it was made in error or the tool failed to deliver.",
+    "index": false,
+    "canonical": "/refund/",
+    "navLabel": "Refund & Cancellation – Youtube Language Learning Transcript Tool",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/refund/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "f640319d5279289b8284a2f1eb71100343dbaddc4a7547188f1a6500c6cd5a8d",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:83c83d824b68e17d8f633c4134190384b8b4fe90d1244ce0649469ebb5236d46",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  }
+],
+  "nav": [
+  {
+    "label": "Home",
+    "href": "/"
+  },
+  {
+    "label": "Pricing",
+    "href": "/pricing/"
+  },
+  {
+    "label": "Transcript tool",
+    "href": "/youtube-transcript-tool/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#eff3f6",
+  "surface": "#ffffff",
+  "text": "#17242e",
+  "accent": "#0b6b57",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "",
+  "navigationModel": "",
+  "heroComposition": "",
+  "radiusFamily": "",
+  "buttonGeometry": "",
+  "surfaceTreatment": "",
+  "backgroundTexture": "",
+  "dataDisplay": "",
+  "iconLanguage": "",
+  "sectionSequence": [
+    "tool-first",
+    "short-answer",
+    "how-it-works",
+    "languages",
+    "worked-example",
+    "faq",
+    "closing-back-to-tool"
+  ],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [
+    "",
+    "",
+    ""
+  ],
+  "typeScale": 1.5,
+  "headingWeight": 600,
+  "headingCase": "none",
+  "contentMeasure": 70,
+  "maxWidth": 1160,
+  "colors": {
+    "background": "#eff3f6",
+    "surface": "#ffffff",
+    "text": "#17242e",
+    "accent": "#0b6b57",
+    "secondary": "#e8a317",
+    "gradient": {
+      "angle": 180,
+      "from": "#d4e3e3",
+      "to": "#abcac6"
+    },
+    "font": "'Hanken Grotesk',ui-sans-serif,system-ui,sans-serif",
+    "headingFont": "'Gantari',ui-sans-serif,system-ui,sans-serif"
+  },
+  "variantDefaults": {
+    "hero": "",
+    "tool": ""
+  },
+  "aestheticDirection": "",
+  "customDialect": {
+    "space": {
+      "related": 1,
+      "group": 1.15,
+      "section": 1.3
+    },
+    "displayFloorBoost": 1,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 1,
+      "distance": 1,
+      "ease": "cubic-bezier(0.3,0,0.2,1)"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "Your video, two columns.",
+    "lede": "Paste a YouTube link and get a study sheet: transcript and translation side by side, vocabulary highlighted, Anki export."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "hero",
+        "variant": "one compact line that reads as the tool's title, no eyebrow,",
+        "emphasis": "lead"
+      },
+      {
+        "type": "tool",
+        "variant": "one white sheet-frame: left third holds the link field and t",
+        "collapse": "stack",
+        "capability": "study-sheet",
+        "motion": "sheet rows stream in as they are known; a stage line and one"
+      },
+      {
+        "type": "prose",
+        "variant": "one short line under the tool: what the free sheet gives, sa",
+        "source": "study-sheet"
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "steps",
+            "variant": "three numbered steps set as plain text on one shared baselin",
+            "source": "how-it-works",
+            "span": 12
+          }
+        ]
+      },
+      {
+        "type": "faq",
+        "source": "faq"
+      },
+      {
+        "type": "actions",
+        "variant": "closing band, one action speaking the tool's verb linking ba",
+        "source": "faq"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/youtube-transcript-tool/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "one compact line naming the plain transcript tool",
+          "emphasis": "lead"
+        },
+        {
+          "type": "tool",
+          "variant": "same white sheet-frame as home, input left, timestamped tran",
+          "collapse": "stack",
+          "capability": "plain-transcript",
+          "motion": "transcript lines stream in as fetched; timestamps settle in"
+        },
+        {
+          "type": "prose",
+          "variant": "three steps as plain numbered text, set beside an aside",
+          "source": "how-it-works"
+        },
+        {
+          "type": "table",
+          "variant": "one real table: format, what it gives, how to get it",
+          "source": "export-formats",
+          "mobilePresentation": "cards"
+        },
+        {
+          "type": "prose",
+          "variant": "two short paragraphs with an aside",
+          "source": "who-this-is-for"
+        },
+        {
+          "type": "faq",
+          "source": "faq"
+        },
+        {
+          "type": "actions",
+          "variant": "closing band, one action with the tool's own verb linking to",
+          "source": "faq"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/pricing/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "one line, the pricing page's own title",
+          "emphasis": "lead"
+        },
+        {
+          "type": "cards",
+          "variant": "plan cards side by side at 1440, every price on the first sc",
+          "source": "plans",
+          "collapse": "stack"
+        },
+        {
+          "type": "table",
+          "variant": "one comparison table, recommended column tinted",
+          "source": "comparison",
+          "mobilePresentation": "cards"
+        },
+        {
+          "type": "faq",
+          "variant": "collapsed questions on billing, cancelling, refunds",
+          "source": "faq"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "prose",
+          "variant": "short guidance beside the form as an aside",
+          "source": "what-to-write"
+        },
+        {
+          "type": "prose",
+          "variant": "short, quiet list",
+          "source": "what-we-cannot-help"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "prose",
+          "source": "free-use"
+        },
+        {
+          "type": "prose",
+          "source": "cloud-explanations"
+        },
+        {
+          "type": "prose",
+          "source": "payments"
+        },
+        {
+          "type": "prose",
+          "source": "requests"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/terms/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "prose",
+          "source": "permitted-use"
+        },
+        {
+          "type": "prose",
+          "source": "no-affiliation"
+        },
+        {
+          "type": "prose",
+          "source": "paid-plans"
+        },
+        {
+          "type": "prose",
+          "source": "liability"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/cookies/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "prose",
+          "source": "cookies-used"
+        },
+        {
+          "type": "prose",
+          "source": "third-party"
+        },
+        {
+          "type": "prose",
+          "source": "control"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/refund/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "prose",
+          "source": "cancellation"
+        },
+        {
+          "type": "prose",
+          "source": "refunds"
+        },
+        {
+          "type": "prose",
+          "source": "packs"
+        },
+        {
+          "type": "prose",
+          "source": "who-to-ask"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "one compact line that reads as the tool's title, no eyebrow,",
+          "emphasis": "lead"
+        },
+        {
+          "type": "tool",
+          "variant": "one white sheet-frame: left third holds the link field and t",
+          "collapse": "stack",
+          "capability": "study-sheet",
+          "motion": "sheet rows stream in as they are known; a stage line and one"
+        },
+        {
+          "type": "prose",
+          "variant": "one short line under the tool: what the free sheet gives, sa",
+          "source": "study-sheet"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "steps",
+              "variant": "three numbered steps set as plain text on one shared baselin",
+              "source": "how-it-works",
+              "span": 12
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "source": "faq"
+        },
+        {
+          "type": "actions",
+          "variant": "closing band, one action speaking the tool's verb linking ba",
+          "source": "faq"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [],
+  "toolSpecs": [
+  {
+    "id": "study-sheet",
+    "title": "Study sheet",
+    "jtbd": "Paste a public YouTube link and the tool builds a study sheet in the browser: side-by-side original and translation sentence by sentence, click a sentence to replay its clip, auto vocabulary list, export to Anki or CSV.",
+    "inputs": [
+      {
+        "id": "url",
+        "kind": "text",
+        "label": "YouTube link",
+        "placeholder": "https://www.youtube.com/watch?v=...",
+        "required": true
+      }
+    ],
+    "output": {
+      "label": "Study sheet",
+      "description": "Two-column sentence sheet (original / translation), per-sentence replay of its clip in an embedded player, auto vocabulary list, Anki and CSV export"
+    },
+    "acceptance": [
+      {
+        "id": "ss-1",
+        "given": {
+          "url": "https://www.youtube.com/watch?v=sample"
+        },
+        "expect": [
+          {
+            "kind": "non-empty"
+          },
+          {
+            "kind": "contains",
+            "value": "translation"
+          }
+        ]
+      },
+      {
+        "id": "ss-2",
+        "given": {
+          "url": "not-a-youtube-link"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "error"
+          }
+        ]
+      },
+      {
+        "id": "ss-3",
+        "given": {
+          "url": "https://youtu.be/sample"
+        },
+        "expect": [
+          {
+            "kind": "non-empty"
+          }
+        ]
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "Each paid cloud ai_explanation sends the sentence text to the site's server; the free lane uploads nothing"
+  },
+  {
+    "id": "plain-transcript",
+    "title": "Plain transcript",
+    "jtbd": "On the transcript tool page the same engine returns the plain transcript of a public YouTube video with per-sentence timestamps, ready to copy or download as text.",
+    "inputs": [
+      {
+        "id": "url",
+        "kind": "text",
+        "label": "YouTube link",
+        "placeholder": "https://www.youtube.com/watch?v=...",
+        "required": true
+      }
+    ],
+    "output": {
+      "label": "Timestamped transcript",
+      "description": "Full transcript, one line per sentence with [mm:ss] timestamps, copy to clipboard or download as .txt"
+    },
+    "acceptance": [
+      {
+        "id": "pt-1",
+        "given": {
+          "url": "https://www.youtube.com/watch?v=sample"
+        },
+        "expect": [
+          {
+            "kind": "non-empty"
+          },
+          {
+            "kind": "contains",
+            "value": "[00:12]"
+          }
+        ]
+      },
+      {
+        "id": "pt-2",
+        "given": {
+          "url": "invalid"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "error"
+          }
+        ]
+      },
+      {
+        "id": "pt-3",
+        "given": {
+          "url": "https://www.youtube.com/watch?v=sample"
+        },
+        "expect": [
+          {
+            "kind": "non-empty"
+          }
+        ]
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "The fetched captions stay in the browser session"
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Paste a public YouTube link and the tool builds a study sheet in the browser: side-by-side original and translation sentence by sentence, click a sentence to replay its clip, auto vocabulary list, export to Anki or CSV.","On the transcript tool page the same engine returns the plain transcript of a public YouTube video with per-sentence timestamps, ready to copy or download as text."],"requiresAuth":true,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in","payment_platform"]},
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "89d8d232cb09322bb5f130009687c93589bde6972d7b374c9488eae916b10647",
+  "assetPlan": [
+  {
+    "path": "/images/entities/cmp-free.svg",
+    "subject": "Free use",
+    "purpose": "",
+    "alt": "Free use",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "cmp-free",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/cmp-output.svg",
+    "subject": "Output",
+    "purpose": "",
+    "alt": "Output",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "cmp-output",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/cmp-audience.svg",
+    "subject": "Built for",
+    "purpose": "",
+    "alt": "Built for",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "cmp-audience",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/price.svg",
+    "subject": "Price",
+    "purpose": "",
+    "alt": "Price",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Price",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/cloud-ai-explanations.svg",
+    "subject": "Cloud AI explanations",
+    "purpose": "",
+    "alt": "Cloud AI explanations",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Cloud AI explanations",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/sentence-by-sentence-explanations.svg",
+    "subject": "Sentence-by-sentence explanations",
+    "purpose": "",
+    "alt": "Sentence-by-sentence explanations",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Sentence-by-sentence explanations",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/example-sentences-and-difficulty-grading.svg",
+    "subject": "Example sentences and difficulty grading",
+    "purpose": "",
+    "alt": "Example sentences and difficulty grading",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Example sentences and difficulty grading",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/study-sheet-on-your-device-transcript-translation-side-by-side.svg",
+    "subject": "Study sheet on your device, transcript translation side by side",
+    "purpose": "",
+    "alt": "Study sheet on your device, transcript translation side by side",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Study sheet on your device, transcript translation side by side",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/auto-vocabulary-list-listen-and-repeat-anki-and-csv-export.svg",
+    "subject": "Auto vocabulary list, listen and repeat, Anki and csv export",
+    "purpose": "",
+    "alt": "Auto vocabulary list, listen and repeat, Anki and csv export",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Auto vocabulary list, listen and repeat, Anki and csv export",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/plain-transcript-with-timestamps-download-transcript-as-text.svg",
+    "subject": "Plain transcript with timestamps, download transcript as text",
+    "purpose": "",
+    "alt": "Plain transcript with timestamps, download transcript as text",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Plain transcript with timestamps, download transcript as text",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#EFF3F6;--surface:#FFFFFF;--surface-alt:#E4EBEF;--text:#17242E;--text-quiet:#46586A;--accent:#0B6B57;--accent-strong:#095747;--on-accent:#FFFFFF;--secondary:#E8A317;--line:#D3DEE5;--radius:14px;--radius-control:10px;--radius-soft:8px;--font-display:'Gantari',ui-sans-serif,system-ui,sans-serif;--font-body:'Hanken Grotesk',ui-sans-serif,system-ui,sans-serif;}html{font-family:var(--font-body);color:var(--text);background:var(--background);}h1,h2,h3,h4{font-family:var(--font-display);font-weight:600;line-height:1.15;letter-spacing:-0.015em;}body{line-height:1.55;font-size:17px;}a{color:var(--accent);}::selection{background:var(--secondary);color:var(--text);}.ss-primary{background:var(--accent);color:var(--on-accent);border-radius:var(--radius-control);}.ss-primary:hover{background:var(--accent-strong);}.ss-primary:focus-visible{outline:2px solid var(--text);outline-offset:2px;}.ss-tool{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);}.ss-field input,.ss-field select,.ss-field textarea{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-control);color:var(--text);}.ss-field input:focus-visible,.ss-field select:focus-visible,.ss-field textarea:focus-visible{outline:2px solid var(--accent);outline-offset:1px;}.sheet-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;border-bottom:1px solid var(--surface-alt);}.sheet-row:hover{background:var(--surface-alt);}.vocab-row{background:color-mix(in srgb,var(--secondary) 18%,var(--surface));}@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;}}",
+  "qualityData": {"cloudUploads":true,"retentionDays":0,"donation":false,"uploadNotice":{"notice":"Uploaded files are used for this job only and deleted when it finishes.","optOut":""}},
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "study-sheet",
+    "plain-transcript"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Gantari:wght@400;700&display=swap"],
+  "ogImage": null,
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Product",
+    "links": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Transcript tool",
+        "href": "/youtube-transcript-tool/"
+      },
+      {
+        "label": "Pricing",
+        "href": "/pricing/"
+      }
+    ]
+  },
+  {
+    "title": "Help",
+    "links": [
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      }
+    ]
+  },
+  {
+    "title": "Legal",
+    "links": [
+      {
+        "label": "Privacy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookie Policy",
+        "href": "/cookies/"
+      },
+      {
+        "label": "Refund Policy",
+        "href": "/refund/"
+      }
+    ]
+  }
+],
+  "footerNote": "An independent study tool, not affiliated with YouTube. Study sheets run on your own device; cloud AI explanations are paid."
+}

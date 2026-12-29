@@ -1,0 +1,43 @@
+{
+  "title": "Contact Youtube Language Learning Transcript Tool",
+  "description": "Write to the site's owner through the message form: a result that looks wrong, a missing feature, a billing question or a privacy request.",
+  "h1": "Contact Youtube Language Learning Transcript Tool",
+  "heroText": "This is an independent site run by its owner, and the form below reaches that owner directly. Every message is read by a person, and most get an answer within a few days.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "One form handles everything. Include the details listed with each kind of message so it can be acted on.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Include the video link you used, the sentence that came out wrong and what you expected. A transcript translation or a wrongly built vocabulary list is fixed fastest with the exact input."
+        },
+        {
+          "title": "A missing feature",
+          "body": "Say what you were trying to do and where you got stuck — for example downloading subtitles when youtube subtitles are missing for a language. Suggestions shape what gets built next."
+        },
+        {
+          "title": "A billing or plan question",
+          "body": "Include the plan name, the date of the charge and what you expected. Charges, cancellations and refunds are described on the [refund and cancellation page](/refund/)."
+        },
+        {
+          "title": "A privacy or deletion request",
+          "body": "Say what you want deleted and the email your payment account uses, if the request is about a purchase. See the [privacy policy](/privacy/) for what the site keeps."
+        }
+      ]
+    },
+    {
+      "id": "what-we-cannot-help",
+      "title": "What the site cannot help with",
+      "body": "The tool reads public YouTube videos only, so private and unlisted videos, age-restricted videos and videos without captions cannot be processed, and no one here can unlock them. Requests to download full video or audio files, or anything infringing a rights holder, are also outside what this site does — the tool works with subtitles and text."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Contact Youtube Language Learning Transcript Tool",
+    "url": "https://site.example/contact/"
+  }
+}

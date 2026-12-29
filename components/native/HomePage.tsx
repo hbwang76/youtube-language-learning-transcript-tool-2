@@ -1,0 +1,144 @@
+// The home page: the study-sheet tool first — one compact headline over the
+// working tool — then the page's sections in the approved order, and the
+// closing band that hands the visitor back to the tool.
+import { Cards, Closing, Faq, HeroTool, Points, Section } from "@/components/Layout";
+import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
+import { rawLinks } from "@/components/site/copy-links";
+import { uiStringsFor } from "@/lib/ui-strings";
+import type { PageContent, Route, SiteConfig } from "@/lib/content";
+import StudySheetTool from "./StudySheetTool";
+
+type HomePageProps = {
+  content: PageContent;
+  config: SiteConfig;
+  route: Route;
+  locale?: string;
+};
+
+const tableDate = (value: string) =>
+  new Date(`${value}T00:00:00Z`).toLocaleDateString("en-GB", {
+    day: "numeric",
+    month: "short",
+    year: "numeric",
+    timeZone: "UTC",
+  });
+
+export default function HomePage({ content, config, route }: HomePageProps) {
+  const ui = uiStringsFor(config.language ?? "en");
+  const primaryCta = content.ctas[0];
+  const language = content.sections.find((s) => s.id === "supported-languages");
+  const note = language?.table;
+  const sources = [
+    ...new Set((note?.rows ?? []).map((r) => r.sourceUrl).filter((s): s is string => Boolean(s))),
+  ];
+
+  return (
+    <>
+      <SiteHeader config={config} />
+      <main id="main">
+        <HeroTool title={content.h1} id="tool" intro={rawLinks(content.heroText)}>
+          <StudySheetTool ui={ui} />
+        </HeroTool>
+
+        {content.sections.map((section) => {
+          if (section.id === "how-it-works") {
+            return (
+              <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
+                <Points
+                  ordered
+                  items={(section.steps ?? []).map((step) => ({ title: step.title, text: step.body }))}
+                />
+              </Section>
+            );
+          }
+          if (section.id === "supported-languages") {
+            return (
+              <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
+                {note ? (
+                  <div className="ss-scroll">
+                    <table className="ss-table">
+                      {note.caption ? <caption className="ss-table-caption">{note.caption}</caption> : null}
+                      <thead>
+                        <tr>
+                          {note.columns.map((column) => (
+                            <th key={column} scope="col">
+                              {column}
+                            </th>
+                          ))}
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {note.rows.map((row) => (
+                          <tr key={row.recordKey ?? row.cells[0]}>
+                            {row.cells.map((cell, index) => (
+                              <td key={index}>{cell}</td>
+                            ))}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                ) : null}
+                {note?.lastCheckedAt ? (
+                  <p className="ss-table-note">
+                    Compared{" "}
+                    <time dateTime={note.lastCheckedAt}>{tableDate(note.lastCheckedAt)}</time>
+                    {sources.length ? (
+                      <>
+                        {" — sources: "}
+                        {sources.map((src, index) => (
+                          <span key={src}>
+                            {index > 0 ? ", " : ""}
+                            <a href={src}>{new URL(src).hostname.replace(/^www\./, "")}</a>
+                          </span>
+                        ))}
+                      </>
+                    ) : null}
+                  </p>
+                ) : null}
+              </Section>
+            );
+          }
+          if (section.id === "study-sheet") {
+            return (
+              <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
+                <Cards>
+                  {(section.items ?? []).map((item) => (
+                    <article key={item.title} className="ss-card">
+                      <h3>{item.title}</h3>
+                      <p>{item.body}</p>
+                    </article>
+                  ))}
+                </Cards>
+              </Section>
+            );
+          }
+          if (section.id === "faq") {
+            return (
+              <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
+                <Faq items={content.faq ?? []} />
+              </Section>
+            );
+          }
+          return (
+            <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
+              <p>{section.body}</p>
+            </Section>
+          );
+        })}
+
+        <Closing
+          id="closing"
+          title={ui.closingHomeTitle}
+          line={ui.closingHomeLine}
+          action={
+            <a className="ss-primary" href="#tool">
+              {primaryCta?.label ?? ui.ssRun}
+            </a>
+          }
+        />
+      </main>
+      <SiteFooter config={config} />
+    </>
+  );
+}

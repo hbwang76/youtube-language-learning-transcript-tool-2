@@ -40,6 +40,7 @@ export interface EngineIssue {
     | "no-captions"
     | "fetch-failed"
     | "network"
+    | "missing-video"
     | "translation-unavailable";
   message: string;
 }
@@ -217,6 +218,43 @@ export interface CaptionApiResponse {
   translated: { lang: string; lines: { t: number; text: string }[] } | null;
 }
 
+/** One caption cue, as the site's reader returns it. */
+export type CaptionCue = { t: number; text: string };
+
+const SENTENCE_END = /[.!?…。？！][”’"')\]]?$/;
+const MAX_SENTENCE_CHARS = 220;
+
+/**
+ * Caption cues arrive as YouTube's caption blocks; sentences are built on the
+ * device. Consecutive cues are joined at sentence punctuation (or a length
+ * cap) and the translated track is joined with the same group sizes, so the
+ * two columns stay line for line.
+ */
+export function pairCues(orig: CaptionCue[], trans: CaptionCue[]): SheetLine[] {
+  const lines: SheetLine[] = [];
+  let cursor = 0;
+  for (let i = 0; i < orig.length; ) {
+    let text = orig[i].text;
+    let taken = 1;
+    while (
+      i + taken < orig.length &&
+      text.length < MAX_SENTENCE_CHARS &&
+      !SENTENCE_END.test(text.trimEnd())
+    ) {
+      text += " " + orig[i + taken].text;
+      taken += 1;
+    }
+    let transText = "";
+    while (cursor < trans.length && cursor < i + taken) {
+      transText += (transText ? " " : "") + trans[cursor].text;
+      cursor += 1;
+    }
+    lines.push({ t: orig[i].t, orig: text.trim(), trans: transText.trim() });
+    i += taken;
+  }
+  return lines;
+}
+
 /**
  * Reads the public caption track of one video through the site's same-origin
  * reader and pairs it with the auto-translated track in the visitor's
@@ -246,7 +284,7 @@ export async function fetchCaptionTrack(
         code = "no-captions";
         message = "This video has no readable captions, so there is no transcript to study from. Try a different video that has captions turned on.";
       } else if (body?.error === "video_not_found") {
-        code = "fetch-failed";
+        code = "missing-video";
         message = "YouTube does not know this video. Check the link — it may be private, deleted or mistyped.";
       } else if (body?.message) {
         message = body.message;
@@ -257,12 +295,7 @@ export async function fetchCaptionTrack(
     throw new EngineError(code, message);
   }
   const data = (await response.json()) as CaptionApiResponse;
-  const translatedLines = data.translated?.lines ?? [];
-  const lines: SheetLine[] = data.lines.map((line, index) => ({
-    t: line.t,
-    orig: line.text,
-    trans: translatedLines[index]?.text ?? "",
-  }));
+  const lines = pairCues(data.lines, data.translated?.lines ?? []);
   return {
     videoId,
     title: data.title,

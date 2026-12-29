@@ -1,0 +1,122 @@
+// The transcript tool page: the same caption engine at its plainest — the
+// transcript first, then the page's sections in the approved order, closing
+// back at the tool.
+import { Cards, Closing, Faq, HeroTool, Points, Section } from "@/components/Layout";
+import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
+import { rawLinks } from "@/components/site/copy-links";
+import { uiStringsFor } from "@/lib/ui-strings";
+import type { PageContent, PageSection, Route, SiteConfig } from "@/lib/content";
+import PlainTranscriptTool from "./PlainTranscriptTool";
+
+type TranscriptToolPageProps = {
+  content: PageContent;
+  config: SiteConfig;
+  route: Route;
+  locale?: string;
+};
+
+function paragraphs(body: string): string[] {
+  return body
+    .split(/\n{2,}/)
+    .map((part) => part.trim())
+    .filter(Boolean);
+}
+
+function ExportCards({ items }: { items: NonNullable<PageSection["items"]> }) {
+  return (
+    <Cards>
+      {items.map((item) => (
+        <article key={item.title} className="ss-card">
+          <h3>{item.title}</h3>
+          <p>{item.body}</p>
+        </article>
+      ))}
+    </Cards>
+  );
+}
+
+export default function YoutubeTranscriptToolPage({
+  content,
+  config,
+}: TranscriptToolPageProps) {
+  const ui = uiStringsFor(config.language ?? "en");
+  // The tool's own button carries the primary CTA's words, so the intro only
+  // repeats the CTA labels the hero text does not already carry.
+  const extraCtas = content.ctas.filter(
+    (cta) => !cta.primary && !content.heroText.includes(cta.label),
+  );
+
+  return (
+    <>
+      <SiteHeader config={config} />
+      <main id="main">
+        <HeroTool
+          title={content.h1}
+          id="tool"
+          intro={
+            <>
+              {rawLinks(content.heroText)}
+              {extraCtas.length ? (
+                <span className="ss-hero-extra">
+                  {extraCtas.map((cta) => (
+                    <a key={cta.href} href={cta.href}>
+                      {cta.label}
+                    </a>
+                  ))}
+                </span>
+              ) : null}
+            </>
+          }
+        >
+          <PlainTranscriptTool ui={ui} />
+        </HeroTool>
+
+        {content.sections.map((section) => {
+          if (section.id === "how-it-works") {
+            return (
+              <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
+                <Points
+                  ordered
+                  items={(section.steps ?? []).map((step) => ({ title: step.title, text: step.body }))}
+                />
+              </Section>
+            );
+          }
+          if (section.id === "export-formats") {
+            return (
+              <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
+                {section.items?.length ? <ExportCards items={section.items} /> : <p>{section.body}</p>}
+              </Section>
+            );
+          }
+          if (section.id === "faq") {
+            return (
+              <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
+                <Faq items={content.faq ?? []} />
+              </Section>
+            );
+          }
+          return (
+            <Section key={section.id} id={section.id} title={section.title}>
+              {paragraphs(section.body).map((text, index) => (
+                <p key={index}>{text}</p>
+              ))}
+            </Section>
+          );
+        })}
+
+        <Closing
+          id="closing"
+          title={ui.closingToolTitle}
+          line={ui.closingToolLine}
+          action={
+            <a className="ss-primary" href="#tool">
+              {ui.ptRun}
+            </a>
+          }
+        />
+      </main>
+      <SiteFooter config={config} />
+    </>
+  );
+}

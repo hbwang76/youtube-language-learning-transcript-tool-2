@@ -19,6 +19,12 @@
 // and audio worklets). A missing manifest or an unmapped route fails open: no
 // script-src is sent for that response, with a console note so the gap is
 // observable.
+import { handleShipsiteAuth } from "./lib/shipsite-auth.mjs";
+import { handleShipsiteRelay } from "./lib/shipsite-relay.mjs";
+import { handleApi } from "./backend/router.mjs";
+import { upsertUser } from "./backend/db.mjs";
+import { fulfillEvent } from "./backend/pay.mjs";
+
 const cspManifestCache = new WeakMap();
 
 // The site's analytics report through its own Content-Security-Policy. A
@@ -202,6 +208,26 @@ export default {
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
+    // The /api gate: the platform's sign-in kit and relay run first (they own
+    // their routes when their bridge secrets are bound), then the site's own
+    // backend contract routes (backend/router.mjs) serve everything else,
+    // including the auth routes while the bridge is unbound.
+    if (new URL(request.url).pathname.startsWith("/api/")) {
+      try {
+        const auth = await handleShipsiteAuth(request, env, {
+          onUser: (info) => upsertUser(env.DB, info?.userSub, info?.email ?? null),
+        });
+        if (auth) return auth;
+      } catch { /* the site's own handlers serve auth when the kit cannot */ }
+      try {
+        const relay = await handleShipsiteRelay(request, env, { projectId: env.SHIPSITE_PROJECT_ID, fulfill: fulfillEvent });
+        if (relay) return relay;
+      } catch { /* fall through to the site's own handlers */ }
+      const api = await handleApi(request, env, ctx);
+      api.headers.set("X-Content-Type-Options", "nosniff");
+      api.headers.set("Referrer-Policy", referrerPolicyFor(request.url));
+      return api;
+    }
     const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);

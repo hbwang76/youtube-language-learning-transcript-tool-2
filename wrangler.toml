@@ -19,6 +19,8 @@ enabled = true
 binding = "CF_VERSION_METADATA"
 
 [vars]
+SHIPSITE_PROJECT_ID = "prj_0b6620ba-828"
+SHIPSITE_ANALYTICS = "off"
 NEXT_PUBLIC_SITE_URL = "https://prj-0b6620ba-828-youtube-languag.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
 
@@ -39,8 +41,16 @@ enabled = true
 binding = "CF_VERSION_METADATA"
 
 [env.preview.vars]
+SHIPSITE_PROJECT_ID = "prj_0b6620ba-828"
+SHIPSITE_ANALYTICS = "off"
 NEXT_PUBLIC_SITE_URL = "https://prj-0b6620ba-828-youtube-languag.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "preview"
+
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "youtube-lang-transcript-preview"
+database_id = "b02b37cb-83aa-4d1d-8d33-4aa82c2a13a8"
+migrations_dir = "migrations"
 
 [env.production]
 name = "youtube-language-learning-transcript-tool-2"
@@ -59,5 +69,13 @@ enabled = true
 binding = "CF_VERSION_METADATA"
 
 [env.production.vars]
+SHIPSITE_PROJECT_ID = "prj_0b6620ba-828"
+SHIPSITE_ANALYTICS = "off"
 NEXT_PUBLIC_SITE_URL = "https://prj-0b6620ba-828-youtube-languag.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "youtube-lang-transcript-prod"
+database_id = "e1ac3707-9b64-4761-a058-4c1a31fdec9e"
+migrations_dir = "migrations"

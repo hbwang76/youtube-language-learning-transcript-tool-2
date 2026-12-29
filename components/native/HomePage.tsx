@@ -51,9 +51,9 @@ export default function HomePage({ content, config, route }: HomePageProps) {
               </Section>
             );
           }
-          if (section.id === "supported-languages") {
+          if (section.id === "supported-languages" && language) {
             return (
-              <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
+              <Section key={section.id} id={language.id} title={section.title} lead={section.body}>
                 {note ? (
                   <div className="ss-scroll">
                     <table className="ss-table">

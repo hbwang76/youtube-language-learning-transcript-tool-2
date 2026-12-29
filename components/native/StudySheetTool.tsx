@@ -68,7 +68,6 @@ export default function StudySheetTool({ ui }: { ui: UiStrings }) {
   const [sheet, setSheet] = useState<SheetResult | null>(null);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
   const [errorCode, setErrorCode] = useState<string | undefined>(undefined);
-  const [replay, setReplay] = useState<number | null>(null);
   const [copied, setCopied] = useState(false);
   const abortRef = useRef<AbortController | null>(null);
   const inputRef = useRef<HTMLInputElement>(null);
@@ -100,7 +99,6 @@ export default function StudySheetTool({ ui }: { ui: UiStrings }) {
         setErrorMsg(`${ui.errorPrefix} ${ui.errInvalid}`);
         setErrorCode("invalid_url");
         setSheet(null);
-        setReplay(null);
         setState("error");
         return;
       }
@@ -111,7 +109,6 @@ export default function StudySheetTool({ ui }: { ui: UiStrings }) {
       setErrorCode(undefined);
       setCopied(false);
       setSheet(null);
-      setReplay(null);
       setState("working");
       setStage(0);
       setPct(20);
@@ -352,26 +349,7 @@ export default function StudySheetTool({ ui }: { ui: UiStrings }) {
             </div>
           </div>
 
-          {replay !== null ? (
-            <div className="ss-replay" role="region" aria-label={ui.replayRegionLabel}>
-              {sheet.sample ? (
-                <p className="ss-replay-note">{ui.replaySampleNote}</p>
-              ) : (
-                <iframe
-                  key={replay}
-                  src={`https://www.youtube-nocookie.com/embed/${sheet.videoId}?start=${Math.floor(replay / 1000)}&autoplay=1&rel=0&cc_load_policy=1&hl=${lang}`}
-                  title={`${ui.replayRegionLabel} — ${formatClock(replay)}`}
-                  allow="autoplay; encrypted-media; picture-in-picture"
-                  allowFullScreen
-                />
-              )}
-              <div>
-                <button type="button" className="ss-quiet" onClick={() => setReplay(null)}>
-                  {ui.replayClose}
-                </button>
-              </div>
-            </div>
-          ) : null}
+          {sheet.sample ? <p className="ss-replay-note">{ui.replaySampleNote}</p> : null}
 
           <div className="ss-split">
             <div className="ss-col">
@@ -379,15 +357,16 @@ export default function StudySheetTool({ ui }: { ui: UiStrings }) {
               <ul className="ss-lines-list">
                 {sheet.lines.map((line, i) => (
                   <li key={i}>
-                    <button
-                      type="button"
+                    <a
                       className="ss-line-btn"
-                      onClick={() => setReplay(line.t)}
+                      href={`https://www.youtube.com/watch?v=${sheet.videoId}&t=${Math.floor(line.t / 1000)}s`}
+                      target="_blank"
+                      rel="noopener noreferrer"
                       aria-label={formatMessage(ui.replayRowLabel, { time: formatClock(line.t) })}
                     >
                       <span className="ss-ts">{formatStamp(line.t)}</span>
                       <span className="ss-sent">{markUp(line.orig)}</span>
-                    </button>
+                    </a>
                   </li>
                 ))}
               </ul>

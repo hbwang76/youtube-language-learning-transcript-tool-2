@@ -32,7 +32,7 @@ export default function PlainTranscriptTool({ ui }: { ui: UiStrings }) {
   const [result, setResult] = useState<SheetResult | null>(null);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
   const [errorCode, setErrorCode] = useState<string | undefined>(undefined);
-  const [replay, setReplay] = useState<number | null>(null);
+
   const [copied, setCopied] = useState(false);
   const abortRef = useRef<AbortController | null>(null);
   const inputRef = useRef<HTMLInputElement>(null);
@@ -64,7 +64,6 @@ export default function PlainTranscriptTool({ ui }: { ui: UiStrings }) {
         setErrorMsg(`${ui.errorPrefix} ${ui.errInvalid}`);
         setErrorCode("invalid_url");
         setResult(null);
-        setReplay(null);
         setState("error");
         return;
       }
@@ -75,7 +74,6 @@ export default function PlainTranscriptTool({ ui }: { ui: UiStrings }) {
       setErrorCode(undefined);
       setCopied(false);
       setResult(null);
-      setReplay(null);
       setState("working");
       setStage(0);
       setPct(20);
@@ -246,41 +244,23 @@ export default function PlainTranscriptTool({ ui }: { ui: UiStrings }) {
             </div>
           </div>
 
-          {replay !== null ? (
-            <div className="ss-replay" role="region" aria-label={ui.replayRegionLabel}>
-              {result.sample ? (
-                <p className="ss-replay-note">{ui.replaySampleNote}</p>
-              ) : (
-                <iframe
-                  key={replay}
-                  src={`https://www.youtube-nocookie.com/embed/${result.videoId}?start=${Math.floor(replay / 1000)}&autoplay=1&rel=0&cc_load_policy=1`}
-                  title={`${ui.replayRegionLabel} — ${formatClock(replay)}`}
-                  allow="autoplay; encrypted-media; picture-in-picture"
-                  allowFullScreen
-                />
-              )}
-              <div>
-                <button type="button" className="ss-quiet" onClick={() => setReplay(null)}>
-                  {ui.replayClose}
-                </button>
-              </div>
-            </div>
-          ) : null}
+          {result.sample ? <p className="ss-replay-note">{ui.replaySampleNote}</p> : null}
 
           <div className="ss-split">
             <div className="ss-col" style={{ gridColumn: "1 / -1" }}>
               <ol className="pt-lines">
                 {result.lines.map((line, i) => (
                   <li key={i}>
-                    <button
-                      type="button"
+                    <a
                       className="ss-line-btn"
-                      onClick={() => setReplay(line.t)}
+                      href={`https://www.youtube.com/watch?v=${result.videoId}&t=${Math.floor(line.t)}s`}
+                      target="_blank"
+                      rel="noopener noreferrer"
                       aria-label={formatMessage(ui.replayRowLabel, { time: formatClock(line.t) })}
                     >
                       <span className="ss-ts">{formatStamp(line.t)}</span>
                       <span className="pt-text">{line.orig}</span>
-                    </button>
+                    </a>
                   </li>
                 ))}
               </ol>

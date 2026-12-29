@@ -46,12 +46,11 @@ const en = {
   stepVocab: "Vocabulary pulled",
   colOriginal: "Transcript",
   colTranslation: "Translation",
-  replayRowLabel: "Replay this sentence from {time}",
+  replayRowLabel: "Open this sentence in the video at {time}",
   replayRegionLabel: "Clip replay",
-  replayClose: "Stop replay",
   replaySampleNote:
-    "The sample sheet is text only. Paste your own link and its lines replay the real video.",
-  replayHint: "Tap any line to replay that moment of the video here.",
+    "The sample sheet is text only. Paste your own link and every line opens that moment in the video.",
+  replayHint: "Tap any line to open that moment of the video.",
   vocabHead: "Vocabulary from this video",
   vocabTimes: "×{n}",
   noTranslation:

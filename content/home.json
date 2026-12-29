@@ -38,7 +38,7 @@
     {
       "id": "supported-languages",
       "title": "Languages it supports",
-      "body": "The tool reads the youtube captions that already exist on the video, so it works for any language a video has captions in — English, Spanish, Japanese, Korean, French, German and the rest. For learners studying English or another widely captioned language, auto-generated captions give every public video a transcript; human-made captions give the cleanest sentence splits. Each sentence can carry an example-sentence note in the paid plan's cloud explanations, where a stronger cloud model explains usage and grades difficulty sentence by sentence. If a video has no captions at all, there is nothing to read out, and the tool tells you so instead of guessing.",
+      "body": "The tool reads the youtube captions that already exist on the video, so it works for any language a video has captions in — English, Spanish, Japanese, Korean, French, German and the rest.\n\nFor learners studying English or another widely captioned language, auto-generated captions give every public video a transcript; human-made captions give the cleanest sentence splits.\n\nEach sentence can carry an example-sentence note in the paid plan's cloud explanations, where a stronger cloud model explains usage and grades difficulty sentence by sentence.\n\nIf a video has no captions at all, there is nothing to read out, and the tool tells you so instead of guessing.",
       "table": {
         "caption": "What language learners get here compared with tools built for creators",
         "columns": [

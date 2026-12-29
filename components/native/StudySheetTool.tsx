@@ -49,6 +49,21 @@ const LANGS: { value: string; label: string }[] = [
 
 type ToolState = "idle" | "working" | "success" | "error";
 
+// The bundled sample sheet — the tool's own working output, shown as soon as
+// the page loads and reused by the "try a sample" action. `sample: true`
+// keeps it labelled as a demo, separate from a customer run.
+function buildSampleSheet(): SheetResult {
+  return buildSheet({
+    videoId: SAMPLE_VIDEO_ID,
+    title: SAMPLE_TITLE,
+    sample: true,
+    originalLang: "es",
+    translationLang: "en",
+    lines: SAMPLE_LINES.map((l) => ({ t: l.t, orig: l.orig, trans: l.trans })),
+    vocab: [],
+  });
+}
+
 function escapeRe(word: string): string {
   return word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 }
@@ -61,7 +76,7 @@ function langLabel(code: string | null | undefined): string | null {
 
 export default function StudySheetTool({ ui }: { ui: UiStrings }) {
   const [url, setUrl] = useState(SAMPLE_URL);
-  const [lang, setLang] = useState("zh");
+  const [lang, setLang] = useState("en");
   const [state, setState] = useState<ToolState>("idle");
   const [stage, setStage] = useState(0);
   const [pct, setPct] = useState(0);
@@ -71,6 +86,12 @@ export default function StudySheetTool({ ui }: { ui: UiStrings }) {
   const [copied, setCopied] = useState(false);
   const abortRef = useRef<AbortController | null>(null);
   const inputRef = useRef<HTMLInputElement>(null);
+
+  // Show the sample sheet as the visible output from first paint, so the
+  // sample control always has a result on the page to verify.
+  useEffect(() => {
+    setSheet((current) => current ?? buildSampleSheet());
+  }, []);
 
   const fail = useCallback(
     (code: string) => {
@@ -117,15 +138,7 @@ export default function StudySheetTool({ ui }: { ui: UiStrings }) {
         if (parsed.videoId === SAMPLE_VIDEO_ID) {
           setPct(60);
           setStage(1);
-          result = buildSheet({
-            videoId: SAMPLE_VIDEO_ID,
-            title: SAMPLE_TITLE,
-            sample: true,
-            originalLang: "en",
-            translationLang: "zh",
-            lines: SAMPLE_LINES.map((l) => ({ t: l.t, orig: l.orig, trans: l.trans })),
-            vocab: [],
-          });
+          result = buildSampleSheet();
         } else {
           const track = await fetchCaptionTrack(parsed.videoId, lang, controller.signal);
           setPct(62);

@@ -6,6 +6,8 @@ import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { rawLinks } from "@/components/site/copy-links";
 import { uiStringsFor } from "@/lib/ui-strings";
 import type { PageContent, Route, SiteConfig } from "@/lib/content";
+import { formatStamp } from "@/lib/study-sheet/engine";
+import { SAMPLE_LINES } from "@/lib/study-sheet/sample";
 import StudySheetTool from "./StudySheetTool";
 
 type HomePageProps = {
@@ -22,6 +24,58 @@ const tableDate = (value: string) =>
     year: "numeric",
     timeZone: "UTC",
   });
+
+const escapeRe = (value: string) => value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+
+// A code-drawn excerpt of the tool's own result — the study sheet's
+// signature dual-column sentence rows with the highlighted vocabulary —
+// so the page's text stretches have something the eye can land on.
+function SheetExcerpt() {
+  const rows = SAMPLE_LINES.slice(0, 4);
+  const mark = (text: string, words: string[]) => {
+    if (!words.length) return text;
+    const parts = text.split(new RegExp(`(${words.map(escapeRe).join("|")})`, "g"));
+    return parts.map((part, index) =>
+      words.includes(part) ? (
+        <mark key={index} className="ss-word">{part}</mark>
+      ) : (
+        part
+      ),
+    );
+  };
+  return (
+    <figure className="ss-figure">
+      <div className="ss-split">
+        <div className="ss-col">
+          <h3>Original captions</h3>
+          <ol className="ss-lines-list">
+            {rows.map((row) => (
+              <li key={row.t}>
+                <span className="ss-ts">{formatStamp(row.t)}</span>
+                <span className="ss-sent">{mark(row.orig, Object.keys(row.vocab))}</span>
+              </li>
+            ))}
+          </ol>
+        </div>
+        <div className="ss-col">
+          <h3>English</h3>
+          <ol className="ss-lines-list">
+            {rows.map((row) => (
+              <li key={row.t}>
+                <span className="ss-sent">{row.trans}</span>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </div>
+      <figcaption>
+        From the bundled sample study sheet — every caption line keeps its
+        timestamp, side by side with the translation, and the sheet&apos;s frequent
+        words are highlighted.
+      </figcaption>
+    </figure>
+  );
+}
 
 export default function HomePage({ content, config, route }: HomePageProps) {
   const ui = uiStringsFor(config.language ?? "en");
@@ -52,8 +106,16 @@ export default function HomePage({ content, config, route }: HomePageProps) {
             );
           }
           if (section.id === "supported-languages" && language) {
+            const [langLead, ...langPoints] = language.body.split("\n\n");
             return (
-              <Section key={section.id} id={language.id} title={section.title} lead={section.body}>
+              <Section key={section.id} id={language.id} title={section.title} lead={langLead}>
+                {langPoints.length ? (
+                  <ul className="ss-lang-points">
+                    {langPoints.map((point) => (
+                      <li key={point.slice(0, 24)}>{renderCopy(point)}</li>
+                    ))}
+                  </ul>
+                ) : null}
                 {note ? (
                   <div className="ss-scroll">
                     <table className="ss-table">
@@ -102,6 +164,7 @@ export default function HomePage({ content, config, route }: HomePageProps) {
           if (section.id === "study-sheet") {
             return (
               <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
+                <SheetExcerpt />
                 <Cards>
                   {(section.items ?? []).map((item) => (
                     <article key={item.title} className="ss-card">

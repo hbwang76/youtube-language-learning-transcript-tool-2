@@ -11,7 +11,9 @@ import type { SiteConfig } from "@/lib/site-config";
 import { uiStringsFor } from "@/lib/ui-strings";
 
 // The header brand, as the approved home drawing carries it.
-const BRAND_NAME = "Transcript Tool";
+// The header brand, as the site's own name (the config title minus its
+// qualifier), so the wordmark matches the page's h1.
+const BRAND_NAME = "YouTube Language Learning Transcript Tool";
 
 const clean = (path: string) => path.replace(/\/+$/, "") || "/";
 

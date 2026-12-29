@@ -908,6 +908,42 @@ button {
   min-height: 150px;
   resize: vertical;
 }
+
+/* ---- one measure for reading text, one for headings -------------------- */
+
+/* Reading text and section headings share one measure each across every
+   page (QA page-order). Caps only: they never narrow a narrow container. */
+main :where(.ss-flow > p, .ss-lead) {
+  max-inline-size: 68ch;
+}
+main :where(.ss-section h2, .ss-section h3) {
+  max-inline-size: 34ch;
+}
+.ss-lang-points {
+  margin: 0 0 16px;
+  padding-left: 22px;
+  display: grid;
+  gap: 8px;
+}
+
+/* A code-drawn excerpt of the tool's own result — the signature motif of
+   dual-column sentence rows with the highlighted vocabulary — used to give
+   text-only stretches something the eye can land on. */
+.ss-figure {
+  margin: 18px 0 4px;
+  padding: 18px 20px;
+  background: var(--surface-alt);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.ss-figure .ss-split {
+  margin: 0;
+}
+.ss-figure > figcaption {
+  margin-top: 14px;
+  font-size: 13.5px;
+  color: var(--text-quiet);
+}
 .ss-form-status {
   margin: 0;
   font-size: 15px;

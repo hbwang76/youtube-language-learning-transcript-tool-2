@@ -24,6 +24,21 @@ const SAMPLE_URL = `https://www.youtube.com/watch?v=${SAMPLE_VIDEO_ID}`;
 
 type ToolState = "idle" | "working" | "success" | "error";
 
+// The bundled sample transcript — the tool's own working output, shown as
+// soon as the page loads and reused by the sample action. `sample: true`
+// keeps it labelled as a demo, separate from a customer run.
+function buildSampleResult(): SheetResult {
+  return {
+    videoId: SAMPLE_VIDEO_ID,
+    title: SAMPLE_TITLE,
+    sample: true,
+    originalLang: "es",
+    translationLang: null,
+    lines: SAMPLE_LINES.map((l) => ({ t: l.t, orig: l.orig, trans: "" })),
+    vocab: [],
+  };
+}
+
 export default function PlainTranscriptTool({ ui }: { ui: UiStrings }) {
   const [url, setUrl] = useState(SAMPLE_URL);
   const [state, setState] = useState<ToolState>("idle");
@@ -36,6 +51,12 @@ export default function PlainTranscriptTool({ ui }: { ui: UiStrings }) {
   const [copied, setCopied] = useState(false);
   const abortRef = useRef<AbortController | null>(null);
   const inputRef = useRef<HTMLInputElement>(null);
+
+  // Show the sample transcript as the visible output from first paint, so
+  // the sample control always has a result on the page to verify.
+  useEffect(() => {
+    setResult((current) => current ?? buildSampleResult());
+  }, []);
 
   const fail = useCallback(
     (code: string) => {
@@ -82,15 +103,7 @@ export default function PlainTranscriptTool({ ui }: { ui: UiStrings }) {
         if (parsed.videoId === SAMPLE_VIDEO_ID) {
           setPct(60);
           setStage(1);
-          lines = {
-            videoId: SAMPLE_VIDEO_ID,
-            title: SAMPLE_TITLE,
-            sample: true,
-            originalLang: "en",
-            translationLang: null,
-            lines: SAMPLE_LINES.map((l) => ({ t: l.t, orig: l.orig, trans: "" })),
-            vocab: [],
-          };
+          lines = buildSampleResult();
         } else {
           const track = await fetchCaptionTrack(parsed.videoId, "", controller.signal);
           setPct(62);

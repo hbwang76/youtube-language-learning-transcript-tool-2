@@ -54,7 +54,7 @@ export default function YoutubeTranscriptToolPage({
           title={content.h1}
           id="tool"
           intro={
-            <>
+            <p>
               {rawLinks(content.heroText)}
               {extraCtas.length ? (
                 <span className="ss-hero-extra">
@@ -65,7 +65,7 @@ export default function YoutubeTranscriptToolPage({
                   ))}
                 </span>
               ) : null}
-            </>
+            </p>
           }
         >
           <PlainTranscriptTool ui={ui} />

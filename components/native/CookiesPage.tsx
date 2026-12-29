@@ -38,7 +38,7 @@ export default function CookiesPage({ content, config }: CookiesPageProps) {
           </div>
         ) : null}
         {content.sections.map((section) => (
-          <Section key={section.id} id={section.id} title={section.title}>
+          <Section key={section.id} id={section.id === "cookies" ? "cookie-details" : section.id} title={section.title}>
             {section.body}
           </Section>
         ))}

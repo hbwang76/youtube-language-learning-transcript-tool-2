@@ -266,8 +266,12 @@ button {
   text-wrap: balance;
 }
 .ss-hero-tool {
+  /* A grid item with auto margins is never stretched, so its width
+     collapsed to fit-content (54px) inside the hero's lines grid.
+     Give it a definite inline size and centre it with auto margins. */
+  inline-size: 100%;
   max-width: 880px;
-  margin: 0 auto;
+  margin-inline: auto;
 }
 .ss-hero-intro {
   max-width: 680px;
@@ -807,6 +811,13 @@ button {
   border: 1px solid var(--line);
   border-radius: var(--radius-control);
   background: var(--surface);
+}
+@media (max-width: 47.99rem) {
+  /* Keep the comparison table's columns readable at phone width and let
+     .ss-scroll carry the overflow instead of crushing the price cells. */
+  .ss-scroll > .ss-table {
+    min-inline-size: 40rem;
+  }
 }
 .ss-table {
   width: 100%;

@@ -916,6 +916,10 @@ button {
 main :where(.ss-flow > p, .ss-lead) {
   max-inline-size: 68ch;
 }
+/* Leads break evenly between phrases so no last line is left a short orphan. */
+main :where(.ss-lead, .ss-hero-lead) {
+  text-wrap: balance;
+}
 main :where(.ss-section h2, .ss-section h3) {
   max-inline-size: 34ch;
 }

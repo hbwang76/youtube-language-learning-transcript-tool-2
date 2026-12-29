@@ -6,6 +6,8 @@ import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { rawLinks } from "@/components/site/copy-links";
 import { uiStringsFor } from "@/lib/ui-strings";
 import type { PageContent, PageSection, Route, SiteConfig } from "@/lib/content";
+import { formatStamp } from "@/lib/study-sheet/engine";
+import { SAMPLE_LINES } from "@/lib/study-sheet/sample";
 import PlainTranscriptTool from "./PlainTranscriptTool";
 
 type TranscriptToolPageProps = {
@@ -20,6 +22,29 @@ function paragraphs(body: string): string[] {
     .split(/\n{2,}/)
     .map((part) => part.trim())
     .filter(Boolean);
+}
+
+// A code-drawn excerpt of the tool's own sample output — caption sentences
+// each with the timestamp that opens that moment of the video — so the
+// page's how-it-works stretch shows what it describes.
+function TranscriptExcerpt() {
+  const rows = SAMPLE_LINES.slice(0, 4);
+  return (
+    <figure className="ss-figure">
+      <ol className="pt-lines">
+        {rows.map((row) => (
+          <li key={row.t}>
+            <span className="ss-ts">{formatStamp(row.t)}</span>
+            <span className="pt-text">{row.orig}</span>
+          </li>
+        ))}
+      </ol>
+      <figcaption>
+        What comes back for the bundled sample video: every caption sentence
+        of the transcript, each with the timestamp of that moment.
+      </figcaption>
+    </figure>
+  );
 }
 
 function ExportCards({ items }: { items: NonNullable<PageSection["items"]> }) {
@@ -79,6 +104,7 @@ export default function YoutubeTranscriptToolPage({
                   ordered
                   items={(section.steps ?? []).map((step) => ({ title: step.title, text: step.body }))}
                 />
+                <TranscriptExcerpt />
               </Section>
             );
           }

@@ -88,7 +88,7 @@
     "@graph": [
       {
         "@type": "SoftwareApplication",
-        "name": "YouTube Transcript Tool by Youtube Language Learning Transcript Tool",
+        "name": "YouTube Transcript Tool by SubLearner",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Web browser",
         "offers": {

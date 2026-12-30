@@ -1,0 +1,68 @@
+{
+  "title": "About This YouTube Language Learning Transcript Tool",
+  "description": "What this site is, who it is for, and how it differs from other transcript tools: it reads the captions already on the video and turns them into study outputs.",
+  "h1": "What This Site Is, and Who It Is For",
+  "heroText": "This page is the plain answer to \"what is this tool?\": you paste one public YouTube link and get a study sheet for that video — the original language and a translation side by side, sentence by sentence, with every line clickable back to its moment in the video, a vocabulary list pulled automatically from the text, and export to CSV or Anki. The rest of this page covers who the study sheet is for and what makes it different from a plain transcript tool. If you only want the raw text, the <a href=\"/youtube-transcript-tool/\">transcript tool</a> is a paste away.",
+  "ctas": [
+    {
+      "label": "Open the tool",
+      "href": "/youtube-transcript-tool/",
+      "primary": true
+    },
+    {
+      "label": "See plans and limits",
+      "href": "/pricing/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-this-site-is",
+      "title": "What this site does",
+      "body": "This is the about page for the site — the overview of what the tool is, before any how-to. The tool takes a single input: the address of a public YouTube video. From that link it builds a study sheet. The video's original language sits on one side, a translation on the other, aligned sentence by sentence. Every line is clickable and jumps to the moment in the video where that sentence is spoken. Under the two columns runs a vocabulary list pulled automatically from the text, and the whole thing exports — sentence cards to Anki, the vocabulary list to CSV — so revision continues after the tab closes.\n\nA worked run looks like this. You paste the link of an interview in the language you are learning. The transcript comes back first, and that is your checkpoint: scan the opening sentences against what you know the speaker said and confirm the timestamps land where the video does. Checked, the same text becomes the study sheet — sentences paired with their translations, likely vocabulary collected into a list. From there you replay any sentence by clicking its line, look up the words you do not know, and send the result to Anki in a single export. Input: one link. Checked output: a study sheet you can trust, because you verified it against the video itself."
+    },
+    {
+      "id": "who-it-is-for",
+      "title": "Who the study sheet is for",
+      "body": "The tool is built for learners who use native-speaker YouTube videos to study a language at an intermediate-to-advanced level. The situation it serves is a familiar one: you have found a video you want to master — not watch once and move on, but actually learn. You want to look up words as you go, replay the sentences that went by too fast, and keep the material for revision next week. The study sheet exists so that none of that has to be assembled by hand from a raw caption dump.\n\nIt is equally plain about what it is not for. Professional transcription and subtitling — delivering formatted transcripts of other people's content as a service — is a different trade with different needs, and this tool does not serve it. Meeting and podcast transcription are out of scope for the same reason. If your goal is a clean text file of a video for work rather than study material for learning a language, another category of tool will fit you better."
+    },
+    {
+      "id": "how-it-differs",
+      "title": "How it differs from other caption tools",
+      "body": "The verifiable difference is where the text comes from and what it costs you to trust it. This tool reads the captions that already exist on the video instead of generating an AI transcription of the audio, so what you study is what the video actually says — no transcription model stands between you and the speaker, inventing wording. Every sentence carries a timestamp, and clicking a sentence jumps straight to that moment in the video, so checking a line against the speaker takes a click rather than scrubbing through the timeline.\n\nTwo practical consequences follow. First, the accuracy of a study session is the accuracy of the video's own captions: where the creator supplied human-made captions, you get their exact wording, and where only YouTube's automatic captions exist, the text follows those, speech errors included. Second, because there is no audio to transcribe, nothing is uploaded anywhere — the whole run happens in your browser, on your device."
+    },
+    {
+      "id": "two-outputs",
+      "title": "One link, two outputs",
+      "body": "The same link gives you two things, both built from the same captions. Where the free tier ends and the paid features begin — AI sentence explanations, a cross-device learning library, the allowances themselves — is described on the <a href=\"/pricing/\">pricing page</a>, and this page does not repeat it.",
+      "items": [
+        {
+          "title": "The clean transcript",
+          "body": "The plain transcript with a timestamp on every sentence lives at the <a href=\"/youtube-transcript-tool/\">transcript tool</a>. It is text you can copy or download — the right starting point for scanning a video and deciding whether it is worth studying sentence by sentence."
+        },
+        {
+          "title": "The study sheet",
+          "body": "The study sheet is built from that same transcript at the <a href=\"/\">language learning tool</a>: original and translation sentence by sentence, the automatically pulled vocabulary list, and export to CSV or Anki so review continues after the tab closes. Same video, same captions, two depths of output — take the raw text when that is all you need, and the study sheet when you want to learn from it."
+        }
+      ]
+    },
+    {
+      "id": "try-the-tool",
+      "title": "Back to the tool",
+      "body": "That is the whole idea: one pasted link, and the video you already wanted to learn from becomes material you can study and keep. If a video like that is sitting in your watch history, <a href=\"/youtube-transcript-tool/\">paste the link and get the transcript</a> — the study sheet is one step from there. This page is reviewed and refreshed on a monthly cadence, so what you read here matches what the tool does."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Where does the text in the study sheet come from?",
+      "answer": "From the video's own captions on YouTube. The tool reads the captions attached to the video on the platform rather than producing a transcription of its own, so the wording you study is the wording that ships with the video."
+    },
+    {
+      "question": "What happens if a video has no captions?",
+      "answer": "The tool cannot produce a transcript for that video. With no captions to read there is no text to align, translate or export — pick a video that carries captions, whether human-made or automatic."
+    },
+    {
+      "question": "Where are the plans and limits described?",
+      "answer": "On the pricing page: <a href=\"/pricing/\">/pricing/</a>. This page deliberately does not restate prices or allowances — the pricing page is their single home."
+    }
+  ]
+}

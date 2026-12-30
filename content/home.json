@@ -2,7 +2,7 @@
   "title": "YouTube Language Learning Tool – Turn Any Video into a Study Sheet",
   "description": "A free language learning tool: paste a YouTube link and study it — side-by-side transcript and translation, a vocabulary list, listen-and-repeat on every sentence, Anki export. In your browser, no sign-up.",
   "eyebrow": "A language learning tool — not just a transcript downloader",
-  "h1": "YouTube Language Learning Transcript Tool",
+  "h1": "SubLearner – YouTube Language Learning Tool",
   "heroText": "Paste a public YouTube link and turn any video into a language lesson: the transcript and its translation side by side, sentence by sentence, every sentence clickable back to the video for listen-and-repeat practice, with a vocabulary list ready for Anki. The lesson — transcript, translation, vocabulary and export — is built in your browser and free, with no account and no monthly count. A paid plan adds cloud AI sentence explanations for when you want more than the sheet. <a href=\"/youtube-transcript-tool/\">Start with a video now</a> or see what the <a href=\"/pricing/\">paid plans</a> add.",
   "ctas": [
     {
@@ -141,12 +141,12 @@
     "@graph": [
       {
         "@type": "WebSite",
-        "name": "Youtube Language Learning Transcript Tool",
+        "name": "SubLearner",
         "url": "https://site.example/"
       },
       {
         "@type": "SoftwareApplication",
-        "name": "Youtube Language Learning Transcript Tool",
+        "name": "SubLearner",
         "applicationCategory": "EducationalApplication",
         "operatingSystem": "Web browser",
         "offers": {

@@ -1,0 +1,53 @@
+{
+  "title": "YouTube Subtitles Vocabulary List – Auto-Generated",
+  "description": "Paste a YouTube link and get a vocabulary list built from the video's subtitles, with translations and export to Anki or CSV for review.",
+  "h1": "Build a Vocabulary List from Any YouTube Video's Subtitles",
+  "heroText": "Paste the link of a YouTube video and this page's tool reads the video's captions and hands you back a vocabulary list — the same paste-a-link flow the home page documents, aimed straight at the vocabulary outcome. Each word arrives with the real sentence it came from, sitting alongside the video's original language and a translation side by side, and the whole list exports to Anki or CSV so your review continues in your own deck. No copying words out of a transcript by hand, no account to create. If you only want the raw text of a video, the <a href=\"/youtube-transcript-tool/\">transcript tool</a> does that in the same paste-a-link way.",
+  "ctas": [
+    {
+      "label": "Get the plain transcript instead",
+      "href": "/youtube-transcript-tool/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "Paste a link, get the list",
+      "body": "The tool takes one input: the link of a public YouTube video that carries captions. Paste it, and the tool reads the YouTube subtitles attached to that video, splits them into sentences, and collects a vocabulary list from the video automatically. Nothing in that path involves you copying words out of a caption panel one at a time — the list is built for you from the text already on the video.\n\nIt is free and needs no account: you paste the link and the run happens right in the page. Because the tool reads the captions that already exist on the video rather than transcribing the audio, what ends up in the list is what the video actually says. The one requirement is on the video's side — it must be public and it must have captions, human-made or automatic, because with no captions there is no text to build a list from."
+    },
+    {
+      "id": "choosing-words",
+      "title": "How the words are chosen",
+      "body": "The list is pulled out of the video automatically — likely vocabulary collected from the captions into one place, so you are scanning a curated list instead of re-reading the whole transcript hunting for words worth noting.\n\nThe deciding step stays yours, and that is deliberate. The tool gathers the candidates; you scan the list, skip the words you already know, and keep the ones that are new to you. Since every entry keeps the sentence it came from (the next section covers that), judging whether a word deserves a place in your deck takes a glance at how the speaker actually used it, not a guess from the word alone. That split — the tool collects, you choose — is what keeps the list useful for a learner at your level rather than a dump of every token in the video."
+    },
+    {
+      "id": "what-you-get",
+      "title": "Every word keeps its sentence",
+      "body": "The vocabulary list does not sit alone on the page. It runs alongside the side-by-side transcript — the video's original language on one side, a translation on the other — aligned sentence by sentence. That means each word in the list keeps its real example sentence from the video: the exact line where the speaker used it, with the translation next to it, not a dictionary definition bolted on from somewhere else.\n\nThe sentences are clickable too. Click one and the video replays that moment — the sentence you are studying, spoken by the speaker, at the timestamp where it happened. That turns the list into listen-and-repeat practice: hear the word in its sentence, say it back, move to the next. It also doubles as a check — if a word's example sentence reads oddly, one click tells you whether the caption or your reading is at fault."
+    },
+    {
+      "id": "export",
+      "title": "Take the list to Anki or CSV",
+      "body": "A list on this page is a starting point; review happens in your spaced repetition deck over the following weeks. So the vocabulary list exports to Anki or CSV. Export it, import it, and each word you kept becomes a card in the deck you already study from — with its example sentence from the video attached, so the card reviews the word in context rather than in isolation.\n\nThe same tool serves the sentence-level flow as a sibling use: exporting the transcript itself as Anki cards, one per sentence, when you want to review whole lines instead of single words. Both flows start from the same pasted link and the same captions. And when all you need is the clean text — to scan before committing to a study session, or to copy elsewhere — the <a href=\"/youtube-transcript-tool/\">transcript tool</a> gives you the plain transcript with a timestamp on every sentence. If you want the full picture of how the two outputs fit together, the <a href=\"/about-the-tool/\">about page</a> covers it."
+    },
+    {
+      "id": "try-it",
+      "title": "Build a list from your video",
+      "body": "That is the whole job on one page: paste a link, read the words worth learning with their real sentences, and send them to your deck. If the video you wanted to study is sitting in an open tab, <a href=\"#tool\">build the vocabulary list</a> from it now — the tool on this page is waiting for the link."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Which videos can I build a vocabulary list from?",
+      "answer": "Public YouTube videos that have captions available — either captions the creator supplied or YouTube's automatic ones. The list is built from those captions, so a private or unlisted video, or a public video shipped with no captions at all, has no text for the tool to read and will not produce a list."
+    },
+    {
+      "question": "Which languages does the vocabulary list work for?",
+      "answer": "Any language the video has captions in. The list comes from the captions attached to the video, so whatever language those captions carry is the language your list is built from — nothing is restricted to a fixed set of languages."
+    },
+    {
+      "question": "How do I get the list into Anki?",
+      "answer": "Export the list from the tool as an Anki file, then open Anki and use its import to bring the file into your deck — File, then Import, and pick the file you downloaded. Each entry lands as a card with its example sentence from the video attached, ready for your normal review schedule."
+    }
+  ]
+}

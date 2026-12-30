@@ -12,6 +12,8 @@ import PrivacyPage from "./PrivacyPage";
 import RefundPage from "./RefundPage";
 import TermsPage from "./TermsPage";
 import YoutubeTranscriptToolPage from "./YoutubeTranscriptToolPage";
+import AboutTheToolPage from "./AboutTheToolPage";
+import VocabularyListPage from "./VocabularyListPage";
 
 // AUTO-COMPOSED by the per-route native authoring pass — entries are
 // merged per route from each accepted patch; hand edits are overwritten.
@@ -32,5 +34,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/refund/": RefundPage,
   "/terms/": TermsPage,
   "/youtube-transcript-tool/": YoutubeTranscriptToolPage,
+  "/about-the-tool/": AboutTheToolPage,
+  "/youtube-subtitles-vocabulary-list/": VocabularyListPage,
 };
 

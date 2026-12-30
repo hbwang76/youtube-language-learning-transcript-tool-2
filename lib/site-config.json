@@ -1,7 +1,7 @@
 {
-  "title": "YouTube Language Learning Transcript Tool – Free Study Sheets",
+  "title": "SubLearner – Free Study Sheets",
   "description": "Paste a YouTube link and get a free language-learning study sheet: side-by-side transcript, sentence replay, auto vocabulary list and Anki export.",
-  "brandName": "Youtube Language Learning Transcript Tool",
+  "brandName": "SubLearner",
   "domain": "youtube-language-learning-transcript-tool-2.shipsite-preview.dev",
   "language": "en",
   "locales": [],
@@ -104,7 +104,7 @@
     {
       "path": "/contact/",
       "contentKey": "contact",
-      "title": "Contact Youtube Language Learning Transcript Tool",
+      "title": "Contact SubLearner",
       "description": "Write to the site's owner through the message form: a result that looks wrong, a missing feature, a billing question or a privacy request.",
       "index": false,
       "canonical": "/contact/",
@@ -132,7 +132,7 @@
     {
       "path": "/privacy/",
       "contentKey": "privacy",
-      "title": "Privacy Policy – Youtube Language Learning Transcript Tool",
+      "title": "Privacy Policy – SubLearner",
       "description": "What this site collects: nothing for free device use; sentence text sent only for paid cloud explanations; payment data stays with Stripe.",
       "index": false,
       "canonical": "/privacy/",
@@ -160,7 +160,7 @@
     {
       "path": "/terms/",
       "contentKey": "terms",
-      "title": "Terms of Use – Youtube Language Learning Transcript Tool",
+      "title": "Terms of Use – SubLearner",
       "description": "The rules for using this site: lawful study use, public videos only, no redistribution of copyrighted transcripts, no affiliation with YouTube.",
       "index": false,
       "canonical": "/terms/",
@@ -188,11 +188,11 @@
     {
       "path": "/cookies/",
       "contentKey": "cookies",
-      "title": "Cookie Policy – Youtube Language Learning Transcript Tool",
+      "title": "Cookie Policy – SubLearner",
       "description": "The cookies this site uses: essential ones to keep the site working and Stripe's payment cookies. No advertising cookies.",
       "index": false,
       "canonical": "/cookies/",
-      "navLabel": "Cookie Policy – Youtube Language Learning Transcript Tool",
+      "navLabel": "Cookie Policy – SubLearner",
       "routeArchetype": "legal",
       "indexPolicy": "noindex",
       "publicExposure": true,
@@ -215,11 +215,11 @@
     {
       "path": "/refund/",
       "contentKey": "refund",
-      "title": "Refund & Cancellation – Youtube Language Learning Transcript Tool",
+      "title": "Refund & Cancellation – SubLearner",
       "description": "Cancel anytime from your account; refunds within 14 days of a charge when it was made in error or the tool failed to deliver.",
       "index": false,
       "canonical": "/refund/",
-      "navLabel": "Refund & Cancellation – Youtube Language Learning Transcript Tool",
+      "navLabel": "Refund & Cancellation – SubLearner",
       "routeArchetype": "legal",
       "indexPolicy": "noindex",
       "publicExposure": true,
@@ -238,6 +238,28 @@
       "copyContractRef": "copy:83c83d824b68e17d8f633c4134190384b8b4fe90d1244ce0649469ebb5236d46",
       "verdict": "not_applicable",
       "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/about-the-tool/",
+      "contentKey": "about-the-tool",
+      "role": "article",
+      "title": "About This YouTube Language Learning Transcript Tool",
+      "description": "What this site is, who it is for, and how it differs from other transcript tools: it reads the captions already on the video and turns them into study outputs.",
+      "index": true,
+      "navLabel": "About",
+      "lastModified": "2026-12-30",
+      "canonical": "/about-the-tool/"
+    },
+    {
+      "path": "/youtube-subtitles-vocabulary-list/",
+      "contentKey": "youtube-subtitles-vocabulary-list",
+      "role": "tool_adjacent",
+      "title": "YouTube Subtitles Vocabulary List – Auto-Generated",
+      "description": "Paste a YouTube link and get a vocabulary list built from the video's subtitles, with translations and export to Anki or CSV for review.",
+      "index": true,
+      "navLabel": "Vocabulary List",
+      "lastModified": "2026-12-30",
+      "canonical": "/youtube-subtitles-vocabulary-list/"
     }
   ],
   "nav": [
@@ -252,6 +274,14 @@
     {
       "label": "Transcript tool",
       "href": "/youtube-transcript-tool/"
+    },
+    {
+      "label": "Vocabulary List",
+      "href": "/youtube-subtitles-vocabulary-list/"
+    },
+    {
+      "label": "About",
+      "href": "/about-the-tool/"
     }
   ],
   "navGroups": [],
@@ -1019,6 +1049,10 @@
           "href": "/youtube-transcript-tool/"
         },
         {
+          "label": "Vocabulary List",
+          "href": "/youtube-subtitles-vocabulary-list/"
+        },
+        {
           "label": "Pricing",
           "href": "/pricing/"
         }
@@ -1056,6 +1090,7 @@
     }
   ],
   "footerNote": "An independent study tool, not affiliated with YouTube. Study sheets run on your own device; cloud AI explanations are paid.",
+  "attribution": false,
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [
@@ -1066,5 +1101,6 @@
   },
   "analyticsTags": {
     "ga4": "G-P33MG9ZQQV"
-  }
+  },
+  "googleSiteVerification": "RdNr5EspJJSH6UUYEAEtiguWJBfvWNI1MJtMiM_FN7I"
 }

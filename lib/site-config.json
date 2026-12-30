@@ -9,8 +9,8 @@
     {
       "path": "/",
       "contentKey": "home",
-      "title": "YouTube Language Learning Transcript Tool – Free Study Sheets",
-      "description": "Paste a YouTube link and get a study sheet: side-by-side transcript and translation, vocabulary list, Anki export. Free in your browser, no sign-up.",
+      "title": "YouTube Language Learning Tool – Turn Any Video into a Study Sheet",
+      "description": "A free language learning tool: paste a YouTube link and study it — side-by-side transcript and translation, a vocabulary list, listen-and-repeat on every sentence, Anki export. In your browser, no sign-up.",
       "index": true,
       "canonical": "/",
       "navLabel": "Home",

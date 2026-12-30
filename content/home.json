@@ -1,11 +1,12 @@
 {
-  "title": "YouTube Language Learning Transcript Tool – Free Study Sheets",
-  "description": "Paste a YouTube link and get a study sheet: side-by-side transcript and translation, vocabulary list, Anki export. Free in your browser, no sign-up.",
+  "title": "YouTube Language Learning Tool – Turn Any Video into a Study Sheet",
+  "description": "A free language learning tool: paste a YouTube link and study it — side-by-side transcript and translation, a vocabulary list, listen-and-repeat on every sentence, Anki export. In your browser, no sign-up.",
+  "eyebrow": "A language learning tool — not just a transcript downloader",
   "h1": "YouTube Language Learning Transcript Tool",
-  "heroText": "Paste a public YouTube link and get a study sheet you can learn from: the youtube transcript and its translation side by side, sentence by sentence, with a vocabulary list ready for Anki. The sheet — transcript, translation, vocabulary and export — is built in your browser and free, with no account and no monthly count. A paid plan adds cloud AI sentence explanations for when you want more than the sheet. <a href=\"/youtube-transcript-tool/\">Start with a video now</a> or see what the <a href=\"/pricing/\">paid plans</a> add.",
+  "heroText": "Paste a public YouTube link and turn any video into a language lesson: the transcript and its translation side by side, sentence by sentence, every sentence clickable back to the video for listen-and-repeat practice, with a vocabulary list ready for Anki. The lesson — transcript, translation, vocabulary and export — is built in your browser and free, with no account and no monthly count. A paid plan adds cloud AI sentence explanations for when you want more than the sheet. <a href=\"/youtube-transcript-tool/\">Start with a video now</a> or see what the <a href=\"/pricing/\">paid plans</a> add.",
   "ctas": [
     {
-      "label": "Build a study sheet",
+      "label": "Learn with a video",
       "href": "/youtube-transcript-tool/",
       "primary": true
     },

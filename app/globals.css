@@ -284,6 +284,17 @@ button {
   color: var(--accent-deep);
   font-weight: 600;
 }
+/* The home page's eyebrow line: small caps in the deep teal ink, above the
+   hero text, in the display face — the study workbook's chapter label. */
+.ss-eyebrow {
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--accent-deep);
+  margin: 0 0 10px;
+}
 
 /* ---- the tool -------------------------------------------------------- */
 

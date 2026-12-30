@@ -90,7 +90,16 @@ export default function HomePage({ content, config, route }: HomePageProps) {
     <>
       <SiteHeader config={config} />
       <main id="main">
-        <HeroTool title={content.h1} id="tool" intro={<p>{rawLinks(content.heroText)}</p>}>
+        <HeroTool
+          title={content.h1}
+          id="tool"
+          intro={
+            <>
+              {content.eyebrow ? <p className="ss-eyebrow">{content.eyebrow}</p> : null}
+              <p>{rawLinks(content.heroText)}</p>
+            </>
+          }
+        >
           <StudySheetTool ui={ui} />
         </HeroTool>
 

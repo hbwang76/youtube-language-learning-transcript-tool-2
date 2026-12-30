@@ -1,7 +1,7 @@
 {
-  "title": "Contact Youtube Language Learning Transcript Tool",
+  "title": "Contact SubLearner",
   "description": "Write to the site's owner through the message form: a result that looks wrong, a missing feature, a billing question or a privacy request.",
-  "h1": "Contact Youtube Language Learning Transcript Tool",
+  "h1": "Contact SubLearner",
   "heroText": "This is an independent site run by its owner, and the form below reaches that owner directly. Every message is read by a person, and most get an answer within a few days.",
   "ctas": [],
   "sections": [
@@ -37,7 +37,7 @@
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Contact Youtube Language Learning Transcript Tool",
+    "name": "Contact SubLearner",
     "url": "https://site.example/contact/"
   }
 }

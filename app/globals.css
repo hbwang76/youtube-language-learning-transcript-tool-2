@@ -1,5 +1,5 @@
 /* =====================================================================
-   Youtube Language Learning Transcript Tool — the site's own sheet.
+   SubLearner — the site's own sheet.
    The design: a study workbook on cold paper (#EFF3F6). Deep teal-green
    ink (#0B6B57) carries every action; one fluorescent amber (#E8A317)
    exists only to mark a word worth learning. Gantari sets the display
@@ -905,7 +905,7 @@ button {
   max-width: 560px;
 }
 /* Inner pages: pricing card notes, contact guidance aside, document meta. */
-.ss-plan-note { margin-block-start: 10px; font-size: 0.92rem; line-height: 1.55; color: var(--text-muted, inherit); }
+.ss-plan-note { margin-block-start: 10px; font-size: 0.92rem; line-height: 1.55; max-inline-size: 60ch; color: var(--text-muted, inherit); }
 .ss-plan-soon { display: inline-block; margin-block-start: 12px; padding: 4px 12px; border-radius: 999px; background: var(--surface-alt, var(--surface, transparent)); color: var(--text-muted, inherit); font-size: 0.85rem; font-weight: 600; }
 .ss-guidance { display: grid; gap: 12px; padding: 18px; border: 1px solid var(--line, rgba(11, 107, 87, 0.25)); border-radius: var(--radius, 12px); background: var(--surface, #fff); }
 .ss-guidance h2 { margin: 0; font-size: 1.05rem; }
@@ -976,7 +976,9 @@ main :where(.ss-section h2, .ss-section h3) {
 .ss-plans {
   display: grid;
   gap: 16px;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  /* Two wide cards, not four narrow ones: the notes under each price must
+     read at 45-75 characters a line (design-floor prose-measure). */
+  grid-template-columns: repeat(auto-fit, minmax(min(460px, 100%), 1fr));
   align-items: stretch;
 }
 .ss-plan {

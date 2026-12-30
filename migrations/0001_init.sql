@@ -1,4 +1,4 @@
--- Site tables for Youtube Language Learning Transcript Tool
+-- Site tables for SubLearner
 -- (backend contract 001_init; applied with `wrangler d1 migrations apply DB`).
 -- Auth sessions themselves live in the platform kit's shipsite_* tables,
 -- created on demand by lib/shipsite-auth.mjs; this file holds the site's own

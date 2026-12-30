@@ -119,6 +119,10 @@ export default function YoutubeTranscriptToolPage({
             return (
               <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
                 <Faq items={content.faq ?? []} />
+                <p>
+                  New here? <a href="/about-the-tool/">What this site is, and who it is
+                  for</a> gives the whole picture before you paste a link.
+                </p>
               </Section>
             );
           }

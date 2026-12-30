@@ -24,6 +24,13 @@ function markdownSegment(text: string, base: number): ReactNode {
   return parts.length === 1 ? parts[0] : parts;
 }
 
+/** The same copy as one plain string: raw `<a href>` tags become markdown
+ *  pairs, so a Section can render its lead as a single <p> with the links
+ *  live (the kit's inline() turns the markdown pairs back into anchors). */
+export function leadText(text: string): string {
+  return text.replace(RAW_ANCHOR, "[$2]($1)");
+}
+
 export function rawLinks(text: string): ReactNode {
   const parts: ReactNode[] = [];
   let last = 0;

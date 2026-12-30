@@ -13,7 +13,7 @@ import { uiStringsFor } from "@/lib/ui-strings";
 // The header brand, as the approved home drawing carries it.
 // The header brand, as the site's own name (the config title minus its
 // qualifier), so the wordmark matches the page's h1.
-const BRAND_NAME = "YouTube Language Learning Transcript Tool";
+const BRAND_NAME = "SubLearner";
 
 const clean = (path: string) => path.replace(/\/+$/, "") || "/";
 

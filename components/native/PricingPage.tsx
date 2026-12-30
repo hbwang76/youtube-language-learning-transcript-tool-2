@@ -5,7 +5,7 @@
 // payments are not connected (owner-accounts.md, free-first launch).
 import { Faq, Plans, PlanCard, Section } from "@/components/Layout";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
-import { rawLinks } from "@/components/site/copy-links";
+import { leadText } from "@/components/site/copy-links";
 import { uiStringsFor } from "@/lib/ui-strings";
 import type { PageContent, PageSection, Route, SiteConfig } from "@/lib/content";
 
@@ -58,7 +58,7 @@ export default function PricingPage({ content, config }: PricingPageProps) {
     <>
       <SiteHeader config={config} />
       <main id="main">
-        <Section id="pricing" title={content.h1} level={1} lead={rawLinks(content.heroText)}>
+        <Section id="pricing" title={content.h1} level={1} lead={leadText(content.heroText)}>
           {freeCta ? (
             <div className="pricing-cta">
               <a className="ss-primary" href={freeCta.href}>{freeCta.label}</a>
@@ -107,6 +107,10 @@ export default function PricingPage({ content, config }: PricingPageProps) {
             return (
               <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
                 <Faq items={(content.faq ?? []).map((entry) => ({ question: entry.question, answer: entry.answer }))} />
+                <p>
+                  Not sure what the tool itself does? <a href="/about-the-tool/">What this
+                  site is, and who it is for</a> explains it before you pick a plan.
+                </p>
               </Section>
             );
           }

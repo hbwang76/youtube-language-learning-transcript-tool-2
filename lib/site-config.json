@@ -249,6 +249,17 @@
       "navLabel": "About",
       "lastModified": "2026-12-30",
       "canonical": "/about-the-tool/"
+    },
+    {
+      "path": "/youtube-subtitles-vocabulary-list/",
+      "contentKey": "youtube-subtitles-vocabulary-list",
+      "role": "tool_adjacent",
+      "title": "YouTube Subtitles Vocabulary List – Auto-Generated",
+      "description": "Paste a YouTube link and get a vocabulary list built from the video's subtitles, with translations and export to Anki or CSV for review.",
+      "index": true,
+      "navLabel": "Vocabulary List",
+      "lastModified": "2026-12-30",
+      "canonical": "/youtube-subtitles-vocabulary-list/"
     }
   ],
   "nav": [
@@ -263,6 +274,10 @@
     {
       "label": "Transcript tool",
       "href": "/youtube-transcript-tool/"
+    },
+    {
+      "label": "Vocabulary List",
+      "href": "/youtube-subtitles-vocabulary-list/"
     },
     {
       "label": "About",
@@ -1032,6 +1047,10 @@
         {
           "label": "Transcript tool",
           "href": "/youtube-transcript-tool/"
+        },
+        {
+          "label": "Vocabulary List",
+          "href": "/youtube-subtitles-vocabulary-list/"
         },
         {
           "label": "Pricing",

@@ -69,6 +69,13 @@ export default function AboutTheToolPage({ content, config }: AboutPageProps) {
                     </article>
                   ))}
                 </Cards>
+                <p>
+                  One outcome of the study sheet has its own page:{" "}
+                  <a href="/youtube-subtitles-vocabulary-list/">
+                    building a vocabulary list from a video's subtitles
+                  </a>
+                  , with the words chosen for a deck rather than the lines.
+                </p>
               </Section>
             );
           }
